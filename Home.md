@@ -11,3 +11,4 @@ You have entered the Cloud of Kumos. Below you shall find information about our 
 |:----:|:----:|
 | **Planning the Cloud** | **[Planning documentation](Planning)** |
 | **Executing the Cloud** | **[Executive documentation](Executing)** |
+| **Finding the Bugs** | **[Bug documentation](Found bugs)** |
