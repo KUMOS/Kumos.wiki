@@ -2,7 +2,7 @@
 ![Company logo](https://github.com/KumosOy/Kumos/blob/master/assets/kumos_logo_horizontal.png)
 ***
 # Welcome to Kumos website!
-You have entered the Cloud of Kumos. Below you shall find information about our Cloud System, including the documentation about the planning and executing the Cloud. Head on in to our Cloud.
+You have entered the Cloud of Kumos. Below you shall find information about our Cloud System, including the documentation about the planning and executing the Cloud. Head on into our Cloud.
 
 ## About Kumos
 Kumos is all about the Cloud. We specialize in designing, developing and maintaining the Cloud Services for our customers. We aim to provide you the best Cloud we possibly can.
