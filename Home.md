@@ -5,7 +5,7 @@
 You have entered the Cloud of Kumos. Below you shall find information about our Cloud System, including the documentation about the planning and executing the Cloud. Head on in to our Cloud.
 
 ## About Kumos
-Kumos is all about the Cloud. We specialize in designing, developing and maintaining the Cloud Services for our customers. We aim to provide you the Cloud we possibly can.
+Kumos is all about the Cloud. We specialize in designing, developing and maintaining the Cloud Services for our customers. We aim to provide you the best Cloud we possibly can.
 ***
 **Documentations can be found below**
 
