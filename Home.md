@@ -1,5 +1,6 @@
-# Welcome to Kumos website!
 
 ![Company logo](https://github.com/KumosOy/Kumos/blob/master/assets/kumos_logo_horizontal.png)
+***
+# Welcome to Kumos website!
 
 You have entered the Cloud of Kumos. Below you shall find information about our Cloud System, including the documentation about the planning and executing the Cloud. Head on in to our Cloud.
