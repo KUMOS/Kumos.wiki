@@ -10,3 +10,4 @@ You have entered the Cloud of Kumos. Below you shall find information about our 
 | What is it | Document to examine |
 |:----:|:----:|
 | Planning the Cloud | [Planning documentation](Planning) |
+| Executing the Cloud | [Executive documentation](Executing) |
