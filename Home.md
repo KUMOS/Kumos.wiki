@@ -6,6 +6,7 @@
 You have entered the Cloud of Kumos. Below you shall find information about our Cloud System, including the documentation about the planning and executing the Cloud. Head on in to our Cloud.
 
 **Documentations can be found below**
+
 | What is it | Document to examine |
 |:----:|:----:|
-| Planning the Cloud | [Planning documentation]() |
+| Planning the Cloud | [Planning documentation](Planning) |
