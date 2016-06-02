@@ -1,3 +1,3 @@
 ***
-![Footer](https://github.com/KumosOy/Kumos/blob/master/assets/kumos_icon.png)
+![Footer](https://github.com/KumosOy/Kumos/blob/master/assets/kumos_logo_horizontal.png)
 ***
