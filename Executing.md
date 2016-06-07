@@ -1,6 +1,6 @@
 ![Volgan lautturit](https://github.com/KUMOS/Kumos/blob/master/assets/Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg)
 
-## Executive documentation
+## Documentation about Execution
 
 This page shall contain documentation about the execution of the Cloud. It will tell you how the Cloud is formed and how it stays in one piece.
 
