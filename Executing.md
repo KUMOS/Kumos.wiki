@@ -1,4 +1,4 @@
-![Volgan lautturit](https://github.com/KUMOS/Kumos/blob/master/assets/goodpic.PNG)
+![Volgan lautturit](https://github.com/KUMOS/Kumos/blob/master/assets/goodpic.png)
 
 ## Documentation about Execution
 
