@@ -1,4 +1,4 @@
-![Volgan lautturit](https://github.com/KUMOS/Kumos/blob/master/assets/Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg)
+![Volgan lautturit](https://github.com/KUMOS/Kumos/blob/master/assets/goodpic.PNG)
 
 ## Documentation about Execution
 
