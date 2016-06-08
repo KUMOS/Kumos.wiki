@@ -13,7 +13,7 @@ Kumos is all about the Cloud. We specialize in designing, developing and maintai
 |----|----|
 | Planning the Cloud | [Planning documentation](Planning) |
 | Executing the Cloud | [Executive documentation](Executing) |
-| Finding the Bugs | [Bug documentation](Bugs) |
+| Finding the Bugs | [Bug documentation](Bug-report) |
 ***
 ## Workers of Kumos
 Kumos has four hard-working persons, who want to make the best Cloud.
