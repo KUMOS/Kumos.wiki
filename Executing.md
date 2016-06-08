@@ -2,7 +2,7 @@
 
 ## Documentation about Execution
 
-This page shall contain documentation about the execution of the Cloud. It will tell you how the Cloud is formed and how it stays in one piece. Project had six (6) Sprints and all the happenings on those very Sprints are described below.
+This page shall contain documentation about the execution of the Cloud. It will tell you how the Cloud is formed and how it stays in one piece. All the happenings of the Sprints are described below.
 
 ## Sprint 1
 On this second week of whole Project we finally had access to our Server Room. We started of by installing Ubuntu 14.04 to five or six computers and got them running fine. Next job was to install Docker and Rancher services to our machines. This was all done manually, so it took a good long time to do. 
@@ -20,4 +20,6 @@ Netboot was one of the biggest things on the agenda. Our dream was to install Li
 During this week we also made the Server look like a real Server. We rearranged some computers to create an illusion about a real Server. It was just an illusion though. The rest of this third week was about making the Netboot work correctly and examine Kaa-in-the-Container possibilities. Third week was coming to an end and the first review was just around the corner.
 
 ## Sprint 2
-The second Sprint started on the next Monday with a review of the Sprint 1. In the morning we discovered that half of our Rancher-Slaves were down, again. 
+The second Sprint started on the next Monday with a review of the Sprint 1. In the morning we discovered that half of our Rancher-Slaves were down, again. We rebooted them up again so that we could show some kind of Demo about our work we had accomplished during the first weeks. The review went well and soon it was time to start thinking about the coming Sprint, the Sprint 2.
+
+The second Sprint started by breaking almost everything. We noticed that the Rancher had some difficulties keeping our Slaves alive over the night. Every morning we faced the broken Slaves and we had to reboot them, which also made them lose all of their Services and not only that, but also removing all the contents from the Hard Drive.
