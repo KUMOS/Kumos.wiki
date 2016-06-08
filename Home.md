@@ -18,7 +18,7 @@ Kumos is all about the Cloud. We specialize in designing, developing and maintai
 ## Workers of Kumos
 Kumos has four hard working persons, who want to make the best Cloud.
 
-***Lauri Korte, Junior Cloud Developer***  
-***Visa Laakso, Junior Cloud Developer***  
-***Juho Nissi, Junior Cloud Developer***  
-***Ville Pohjola, Junior Cloud Developer***
+* *Lauri Korte, Junior Cloud Developer*  
+* *Visa Laakso, Junior Cloud Developer*  
+* *Juho Nissi, Junior Cloud Developer*  
+* *Ville Pohjola, Junior Cloud Developer*
