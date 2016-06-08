@@ -14,4 +14,6 @@ Next step was to write a Script, which could be used to install Docker and Ranch
 
 Our Server was now running legitimately and we were happy about it. The next thing was to add some Services to it. IoTitude had some demands about the Services they wanted, for example Kaa, Cassandra, MariaDB and Baasbox. These features were examined but not executed during this second week.
 
-On the third week of the whole Project we started to look at these Services demanded by IoTitude, mostly the Kaa. It was some tough nut to crack. Finally it was installed on the computer, but it never made its way into Container.
+On the third week of the whole Project we started to look at these Services demanded by IoTitude, mostly the Kaa. It was some tough nut to crack. Finally it was installed on the computer, but it never made its way into Container. We tried hard though, but Kaa was not ready to be installed in the Container. We abandoned Kaa at this point and continued on our way onwards to develop our Server.
+
+Netboot was one of the biggest things on the agenda. Our dream was to install Linux, Docker and Rancher with just one click.
