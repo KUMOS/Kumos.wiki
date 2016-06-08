@@ -2,10 +2,9 @@
 
 ## Documentation about Execution
 
-This page shall contain documentation about the execution of the Cloud. It will tell you how the Cloud is formed and how it stays in one piece.
+This page shall contain documentation about the execution of the Cloud. It will tell you how the Cloud is formed and how it stays in one piece. Project had six (6) Sprints and all the happenings on those very Sprints are described below.
 
-**Sprint 1**
-
+## Sprint 1
 On this second week of whole Project we finally had access to our Server Room. We started of by installing Ubuntu 14.04 to five or six computers and got them running fine. Next job was to install Docker and Rancher services to our machines. This was all done manually, so it took a good long time to do. 
 
 We decided what computer the Rancher Master was going to be and gave very 'original names' to all our Slaves, like 'Kone3 and Kone4'.
@@ -16,4 +15,4 @@ Our Server was now running legitimately and we were happy about it. The next thi
 
 On the third week of the whole Project we started to look at these Services demanded by IoTitude, mostly the Kaa. It was some tough nut to crack. Finally it was installed on the computer, but it never made its way into Container. We tried hard though, but Kaa was not ready to be installed in the Container. We abandoned Kaa at this point and continued on our way onwards to develop our Server.
 
-Netboot was one of the biggest things on the agenda. Our dream was to install Linux, Docker and Rancher with just one click.
+Netboot was one of the biggest things on the agenda. Our dream was to install Linux, Docker and Rancher with just one click. The idea was that when you turn on a computer, the Netboot automatically starts installing all the mentioned features. However, this worked only, if the Netboot was active on the computers BIOS, which still needed to be adjusted manually. Other than that, Netboot seemed to work fine. It was only later discovered that Netboot we used actually wiped out the Hard Drive of that computer, which wasn't really useful.
