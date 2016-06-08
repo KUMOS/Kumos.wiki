@@ -3,7 +3,7 @@
 ## Documentation about Execution
 
 This page shall contain documentation about the execution of the Cloud. It will tell you how the Cloud is formed and how it stays in one piece. All the happenings of the Sprints are described below.
-
+***
 ## Sprint 1
 On this second week of whole Project we finally had access to our Server Room. We started of by installing Ubuntu 14.04 to five or six computers and got them running fine. Next job was to install Docker and Rancher services to our machines. This was all done manually, so it took a good long time to do. 
 
@@ -18,7 +18,7 @@ On the third week of the whole Project we started to look at these Services dema
 Netboot was one of the biggest things on the agenda. Our dream was to install Linux, Docker and Rancher with just one click. The idea was that when you turn on a computer, the Netboot automatically starts installing all the mentioned features. However, this worked only, if the Netboot was active on the computers BIOS, which still needed to be adjusted manually. Other than that, Netboot seemed to work fine. It was only later discovered that Netboot we used actually wiped out the Hard Drive of that computer, which wasn't really useful.
 
 During this week we also made the Server look like a real Server. We rearranged some computers to create an illusion about a real Server. It was just an illusion though. The rest of this third week was about making the Netboot work correctly and examine Kaa-in-the-Container possibilities. Third week was coming to an end and the first review was just around the corner.
-
+***
 ## Sprint 2
 The second Sprint started on the next Monday with a review of the Sprint 1. In the morning we discovered that half of our Rancher-Slaves were down, again. We rebooted them up again so that we could show some kind of Demo about our work we had accomplished during the first weeks. The review went well and soon it was time to start thinking about the coming Sprint, the Sprint 2.
 
