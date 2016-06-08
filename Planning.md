@@ -4,3 +4,6 @@ The planning of our Cloud was made during the first two weeks of the Project. Th
 
 The Server Room was unavailable during the first week for there was some kind of Military Cyber thing going on, which prevented our access to our future Server Room. Therefore planning of the Server itself was a bit hard and this was moved to the next week when we actually had access to our Server Room.
 
+Topology version 0.0.0.1
+![](https://github.com/KUMOS/Kumos/blob/master/assets/topokatti.jpg)
+
