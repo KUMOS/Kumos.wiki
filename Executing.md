@@ -16,3 +16,7 @@ Our Server was now running legitimately and we were happy about it. The next thi
 On the third week of the whole Project we started to look at these Services demanded by IoTitude, mostly the Kaa. It was some tough nut to crack. Finally it was installed on the computer, but it never made its way into Container. We tried hard though, but Kaa was not ready to be installed in the Container. We abandoned Kaa at this point and continued on our way onwards to develop our Server.
 
 Netboot was one of the biggest things on the agenda. Our dream was to install Linux, Docker and Rancher with just one click. The idea was that when you turn on a computer, the Netboot automatically starts installing all the mentioned features. However, this worked only, if the Netboot was active on the computers BIOS, which still needed to be adjusted manually. Other than that, Netboot seemed to work fine. It was only later discovered that Netboot we used actually wiped out the Hard Drive of that computer, which wasn't really useful.
+
+During this week we also made the Server look like a real Server. We rearranged some computers to create an illusion about a real Server. It was just an illusion though. The rest of this third week was about making the Netboot work correctly and examine Kaa-in-the-Container possibilities. Third week was coming to an end and the first review was just around the corner.
+
+## Sprint 2
