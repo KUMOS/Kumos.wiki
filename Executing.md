@@ -20,3 +20,4 @@ Netboot was one of the biggest things on the agenda. Our dream was to install Li
 During this week we also made the Server look like a real Server. We rearranged some computers to create an illusion about a real Server. It was just an illusion though. The rest of this third week was about making the Netboot work correctly and examine Kaa-in-the-Container possibilities. Third week was coming to an end and the first review was just around the corner.
 
 ## Sprint 2
+The second Sprint started on the next Monday with a review of the Sprint 1. In the morning we discovered that half of our Rancher-Slaves were down, again. 
