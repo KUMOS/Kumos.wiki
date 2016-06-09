@@ -1,3 +1,4 @@
+![]()
 ## Planning of our mighty Cloud
 
 The planning of our Cloud was made during the first two weeks of the Project. The first week was mainly for learning some basic stuff about the technologies what we were about to use in the very near future. This learning experience consisted of Docker and Rancher technologies, which proved very useful, as we needed to know these things inside and out.
