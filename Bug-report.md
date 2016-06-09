@@ -1,3 +1,4 @@
+![](https://github.com/KUMOS/Kumos/blob/master/assets/bugs.png)
 ## Fixing the bugs
 This page contains all the bugs we have found, bugs to be found and even the non-existing bugs that have somewhat affected our work on the Cloud Infrastructure. All the bugs are reported right below this gibberish.
 ***
