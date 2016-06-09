@@ -6,6 +6,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - *where found*
   - *description*
   - *possible fixes*
+
 **Don't remove this one!**
 ***
 ### Reported bugs
