@@ -1,4 +1,4 @@
-![](https://github.com/KUMOS/Kumos/blob/master/assets/goodpic.png)
+![](https://github.com/KUMOS/Kumos/blob/master/assets/goodpic_smaller_reso.png)
 
 ## Documentation about Execution
 This page contains the documentation about our part in the Project. It shall tell you how the Cloud was made and managed.
