@@ -3,14 +3,20 @@ This page contains all the bugs we have found, bugs to be found and even the non
 ***
 ***All the bugs shall be reported like this example below***
 - Bug no. # - *name of the bug*
-  - *where found*
-  - *description*
-  - *possible fixes*
+  - Where or when found
+    - *where or when the bug was found*
+  - Description
+    - *small description about bug symptoms*
+  - Possible fixes
+    - *what possible fixes were used/can be used*
 
 **Don't remove this one!**
 ***
 ### Reported bugs
-- Bug no. 1 - GRML no work
-  - Bug found during PXE boot
-  - PXE boot did not find graphic-card drivers
-  - Fix: override the graphic-card driver search
+- Bug no. 1 - GRML not working correctly
+  - Where or when found
+    - Bug found during PXE boot
+  - Description
+    - PXE boot did not find graphic-card drivers
+  - Possible fixes
+    - Override the graphic-card driver search when booting
