@@ -26,3 +26,4 @@ The second Sprint started by breaking almost everything. We noticed that the Ran
 ***
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/business_model.jpg)  
 **Business model, 1st version**
+***
