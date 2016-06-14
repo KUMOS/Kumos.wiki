@@ -22,3 +22,7 @@ During this week we also made the Server look like a real Server. We rearranged 
 The second Sprint started on the next Monday with a review of the Sprint 1. In the morning we discovered that half of our Rancher-Slaves were down, again. We rebooted them up again so that we could show some kind of Demo about our work we had accomplished during the first weeks. The review went well and soon it was time to start thinking about the coming Sprint, the Sprint 2.
 
 The second Sprint started by breaking almost everything. We noticed that the Rancher had some difficulties keeping our Slaves alive over the night. Every morning we faced the broken Slaves and we had to reboot them, which also made them lose all of their Services and not only that, but also removing all the contents from the Hard Drive.
+
+***
+![](https://github.com/KUMOS/Kumos/blob/master/assets/business_model.jpg)  
+**Business model, 1st version**
