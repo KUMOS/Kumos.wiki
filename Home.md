@@ -15,7 +15,7 @@ Kumos is all about the Cloud. We specialize in designing, developing and maintai
 | Executing the Cloud | [Executive documentation](Executing) |
 | Finding the Bugs | [Bug documentation](Bug-report) |
 ***
-## Workers of Kumos
+## Employees of Kumos
 Kumos has four hard-working persons, who want to make the best Cloud.
 
 * *Lauri Korte, Junior Cloud Developer*  
