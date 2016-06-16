@@ -18,12 +18,17 @@ Next we shall see what Technologies we are about to use in the future. Technolog
     - GRML
     - Ubuntu 14.04.4 Desktop-version
     - Ubuntu 14.04.4 Server-version
-  - Other techologies
+  - Other technologies
     - Docker
     - Rancher
 
 ***
 
-**Next you'll see the Topology of our Server. This set is valid until further notice.**
+Next you'll see the Topology of our Server. This set is valid until further notice.
 
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/topokatti.jpg)
+
+***
+
+Here is a picture of our Server Room arrangement.
+![]()
