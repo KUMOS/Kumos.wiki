@@ -31,4 +31,4 @@ Next you'll see the Topology of our Server. This set is valid until further noti
 ***
 
 Here is a picture of our Server Room arrangement.
-![]()
+![](https://github.com/KUMOS/Kumos/blob/master/assets/server.jpg)
