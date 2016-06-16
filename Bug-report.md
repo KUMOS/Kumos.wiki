@@ -29,3 +29,11 @@ This page contains all the bugs we have found, bugs to be found and even the non
     - RancherOS unable to join Rancher cattle
   - Possible fixes
     - ????
+
+- Bug no. 3 - Unable to connect the web interface of Wordpress using Mozilla Firefox
+  - Where or when found
+    - Bug found during NAT testing
+  - Description
+    - Firefox was unable to connect to Wordpress' web interface over NAT. Possibly due to forcing https instead of http.
+  - Possible fixes
+    - Chancing port used by Wordpress
