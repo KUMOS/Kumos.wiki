@@ -27,6 +27,6 @@ We started to investigate what caused our Slaves to crash overnight. We did not 
 
 
 
-![](https://github.com/KUMOS/Kumos/blob/master/assets/business_model.jpg)  
+![](https://github.com/KUMOS/Kumos/blob/master/assets/business_model.png)  
 **Business model, 1st version**
 ***
