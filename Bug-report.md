@@ -21,3 +21,11 @@ This page contains all the bugs we have found, bugs to be found and even the non
     - PXE boot did not find graphic-card drivers
   - Possible fixes
     - Override the graphic-card driver search when booting
+
+- Bug no. 2 - RancherOS unable to join Rancher cattle
+  - Where or when found
+    - Bug found when attempting to use RancherOS in slaves
+  - Description
+    - RancherOS unable to join Rancher cattle
+  - Possible fixes
+    - ????
