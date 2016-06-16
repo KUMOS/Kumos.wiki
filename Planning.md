@@ -8,17 +8,22 @@ The Server Room was unavailable during the first week for there was Military Cyb
 Once we gained access to the room we started to plan the Server topology. The plan was to have one Rancher-Master and some Rancher-Slaves to run our Services on the Rancher application. Each Slave, or a Host, would run one or more Services that would be needed by our client IoTitude. Services could be added either from the Rancher itself, or from the image either created manually or from the DockerHub. The first option was clearly the easiest way to do this, but some Services were nowhere to be found. Nothing was made too easy, we understood that now.
 
 To be more precise, we did find almost everything we needed from the Rancher Catalog. The only ones that weren't there were the Baasbox and Kaa. Wondering how we could get them working did our head in. The planning continued, this can be read from the [Executing documentation](executing).
+
 ***
+
 Next we shall see what Technologies we are about to use in the future. Technologies are described below.
 - Used Technologies
   - Operating Systems
-    - RancherOs
-    - GRML 
+    - RancherOS
+    - GRML
     - Ubuntu 14.04.4 Desktop-version
     - Ubuntu 14.04.4 Server-version
+  - Other techologies
+    - Docker
+    - Rancher
 
 ***
+
 **Next you'll see the Topology of our Server. This set is valid until further notice.**
 
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/topokatti.jpg)
-
