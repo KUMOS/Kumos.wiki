@@ -1,7 +1,7 @@
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/planning_smaller_reso.png)
 ## Planning of our mighty Cloud
 
-The planning of our Cloud was made during the first two weeks of the Project. The first week was mainly for learning some basic stuff about the technologies what we were about to use in the very near future. This learning experience consisted of Docker and Rancher technologies, which proved very useful, as we needed to know these things inside and out.
+The planning of our Cloud was made during the first two weeks of the Project. The first week were mainly for learning some basic stuff about the technologies what we were about to use. This learning mainly consisted of Docker and Rancher as we needed to know these things inside and out.
 
 The Server Room was unavailable during the first week for there was Military Cyber exercise going on, which prevented our access to our future Server Room. Therefore planning of the Server itself was a bit hard and this was moved to the next week when we actually had access to our Server Room.
 
@@ -12,6 +12,8 @@ To be more precise, we did find almost everything we needed from the Rancher Cat
 Next we shall see what Technologies we are about to use in the future. Technologies are described below.
 - Used Technologies
   - Operating Systems
+    - RancherOs
+    - GRML 
     - Ubuntu 14.04.4 Desktop-version
     - Ubuntu 14.04.4 Server-version
 
