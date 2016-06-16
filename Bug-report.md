@@ -14,7 +14,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
 **Don't remove this one!**
 ***
 ### Reported bugs
-- Bug no. 1 - GRML not working correctly
+- Bug no. 1 - GRML unable to install with PXE boot
   - Where or when found
     - Bug found during PXE boot
   - Description
