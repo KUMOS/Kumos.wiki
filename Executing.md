@@ -4,7 +4,7 @@
 This page contains the documentation about our part in the Project. It shall tell you how the Cloud was made and managed.
 ***
 ## Sprint 1
-On this second week of whole Project we finally had access to our Server Room. We started of by installing Ubuntu 14.04 to five or six computers and got them running fine. Next job was to install Docker and Rancher services to our machines. This was all done manually, so it took a good long time to do. 
+On this second week of Project we finally had access to our Server Room. We started of by installing Ubuntu 14.04 to six computers and got them running fine. Next job was to install Docker and Rancher services to our machines. This was all done manually, so it took a good long time to do. 
 
 We decided what computer the Rancher Master was going to be and gave very 'original names' to all our Slaves, like 'Kone3 and Kone4'.
 
@@ -14,18 +14,16 @@ Our Server was now running legitimately and we were happy about it. The next thi
 
 On the third week of the whole Project we started to look at these Services demanded by IoTitude, mostly the Kaa. It was some tough nut to crack. Finally it was installed on the computer, but it never made its way into Container. We tried hard though, but Kaa was not ready to be installed in the Container. We abandoned Kaa at this point and continued on our way onwards to develop our Server.
 
-Netboot was one of the biggest things on the agenda. Our dream was to install Linux, Docker and Rancher with just one click. The idea was that when you turn on a computer, the Netboot automatically starts installing all the mentioned features. However, this worked only, if the Netboot was active on the computers BIOS, which still needed to be adjusted manually. Other than that, Netboot seemed to work fine. It was only later discovered that Netboot we used actually wiped out the Hard Drive of that computer, which wasn't really useful.
+Netboot was one of the biggest things on the agenda. Our dream was to install Linux, Docker and Rancher with just one click. The idea was that when you turn on a computer, the Netboot automatically starts installing all the mentioned features. However, this worked only, if the Netboot was active on the computers BIOS, which still needed to be adjusted manually. Other than that, Netboot seemed to work fine. It was only later discovered that Netboot we used actually wiped out the Hard Drive of that computer, which was less than optimal.
 
-During this week we also made the Server look like a real Server. We rearranged some computers to create an illusion about a real Server. It was just an illusion though. The rest of this third week was about making the Netboot work correctly and examine Kaa-in-the-Container possibilities. Third week was coming to an end and the first review was just around the corner.
+During this week we also made the Server Room look like a real Server Room. We rearranged some computers to create an illusion about a real Server Room. It was just an illusion though. The rest of this third week was about making the Netboot work correctly and examine Kaa-in-the-Container possibilities. Third week was coming to an end and the first review was just around the corner.
 ***
 ## Sprint 2
 The second Sprint started on the next Monday with a review of the Sprint 1. In the morning we discovered that half of our Rancher-Slaves were down, again. We rebooted them up again so that we could show some kind of Demo about our work we had accomplished during the first weeks. The review went well and soon it was time to start thinking about the coming Sprint, the Sprint 2.
 
 The second Sprint started by breaking almost everything. We noticed that the Rancher had some difficulties keeping our Slaves alive over the night. Every morning we faced the broken Slaves and we had to reboot them, which also made them lose all of their Services and not only that, but also removing all the contents from the Hard Drive.
 
-We started to investigate what caused our Slaves to crash overnight. We did not find any connections between the ones that had crashed, but still they managed to do it. All Slaves had the same OS though, except one, which still had manual installation of Ubuntu 14.04 from the second week. All other slaves had GRML installed. We thought that this OS might have something to do with our crashed Slaves. We found many potential possibilities for our new OS, but the problem was to find the correct one. We tried the UbuntuServerOS, but this did not make it much better. A few errors later we finally tried RancherOS and this seemed to work fine, but first it did not have any memory and then it did not want to install the RancherAgent.
-
-Soon we found out that RancherOS really wasn't the one for us. It did not work correctly with our PXE booting, which was supposed to make it into Slave, but it did not.
+We started to investigate what caused our Slaves to crash overnight. We did not find any connections between the ones that had crashed, but still they managed to do it. All Slaves had the same OS though, except one, which still had manual installation of Ubuntu 14.04 from the second week. All other slaves had GRML installed. We thought that this OS might have something to do with our crashed Slaves. We found many potential possibilities for our new OS, but the problem was to find the correct one. We tried the UbuntuServerOS, but this did not make it much better. A few errors later we finally tried RancherOS and this seemed to work fine, but it had issues detecting it's hard drives. Soon we found out that RancherOS really wasn't the one for us. It did not work correctly with our PXE booting, which was supposed to make it into Slave, but it did not.
 
 
 
