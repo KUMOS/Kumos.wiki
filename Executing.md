@@ -26,7 +26,7 @@ The second Sprint started by breaking almost everything. We noticed that the Ran
 We started to investigate what caused our Slaves to crash overnight. We did not find any connections between the ones that had crashed, but still they managed to do it. All Slaves had the same OS though, except one, which still had manual installation of Ubuntu 14.04 from the second week. All other slaves had GRML installed. We thought that this OS might have something to do with our crashed Slaves. We found many potential possibilities for our new OS, but the problem was to find the correct one. We tried the UbuntuServerOS, but this did not make it much better. A few errors later we finally tried RancherOS and this seemed to work fine, but it had issues detecting it's hard drives. Soon we found out that RancherOS really wasn't the one for us. It did not work correctly with our PXE booting, which was supposed to make it into Slave, but it did not.
 ***
 Here is a picture of our Server Room arrangement.
-![](https://github.com/KUMOS/Kumos/blob/master/assets/server.jpg)
+![](https://github.com/KUMOS/Kumos/blob/master/assets/server.png)
 ***
 Business model, 1st version
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/business_model.png)  
