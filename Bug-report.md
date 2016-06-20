@@ -3,7 +3,7 @@
 This page contains all the bugs we have found, bugs to be found and even the non-existing bugs that have somewhat affected our work on the Cloud Infrastructure. All the bugs are reported right below this gibberish.
 ***
 ***All the bugs shall be reported like this example below***
-- Bug no. # - *name of the bug*
+- **Bug no. # - *name of the bug***
   - Where or when found
     - *where or when the bug was found*
   - Description
@@ -14,7 +14,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
 **Don't remove this one!**
 ***
 ### Reported bugs
-- Bug no. 1 - GRML unable to install with PXE boot
+- **Bug no. 1 - GRML unable to install with PXE boot**
   - Where or when found
     - Bug found during PXE boot
   - Description
@@ -22,7 +22,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Possible fixes
     - Override the graphic-card driver search when booting
 
-- Bug no. 2 - RancherOS unable to join Rancher cattle
+- **Bug no. 2 - RancherOS unable to join Rancher cattle**
   - Where or when found
     - Bug found when attempting to use RancherOS in slaves
   - Description
@@ -30,7 +30,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Possible fixes
     - None
 
-- Bug no. 3 - Unable to connect the web interface of Wordpress using Mozilla Firefox
+- **Bug no. 3 - Unable to connect the web interface of Wordpress using Mozilla Firefox**
   - Where or when found
     - Bug found during NAT testing
   - Description
@@ -38,7 +38,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Possible fixes
     - Chancing port used by Wordpress
 
-- Bug no. 4 - Slave keeps reconnecting the Rancher
+- **Bug no. 4 - Slave keeps reconnecting the Rancher**
   - Where or when found
     - Found while watching the Rancher
   - Description
