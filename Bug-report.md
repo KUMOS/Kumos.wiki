@@ -28,7 +28,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Description
     - RancherOS unable to join Rancher cattle
   - Possible fixes
-    - ????
+    - None
 
 - Bug no. 3 - Unable to connect the web interface of Wordpress using Mozilla Firefox
   - Where or when found
@@ -37,3 +37,12 @@ This page contains all the bugs we have found, bugs to be found and even the non
     - Firefox was unable to connect to Wordpress' web interface over NAT. Possibly due to forcing https instead of http.
   - Possible fixes
     - Chancing port used by Wordpress
+
+- Bug no. 4 - Slave keeps reconnecting the Rancher
+  - Where or when found
+    - Found while watching the Rancher
+  - Description
+    - One Slave tries to reconnect after loosing the IP address
+  - Possible fixes
+    - Script that reboots the Slave automatically, while Network is not reachable
+    - Manual reboot of the Slave
