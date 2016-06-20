@@ -145,7 +145,6 @@ Here you can also show different naming conventions, references to style guide e
 
 ### 3.2.1 KaMU activation process
 
-![kamu-activation-sequence.png](images/architecture/kamu-activation-sequence.png)
 
 ##3.3 Database architecture
 <!--
@@ -171,8 +170,6 @@ safety aspects
 -->
 
 ### 3.3.1 BaasBox JSON data format
-
-[Instapp/Data specification](https://github.com/IoTitude/Instapp/wiki/Data-specification)
 
 ##3.4 Error and exception handling
 <!--
