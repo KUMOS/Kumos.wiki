@@ -1,4 +1,4 @@
-![IoTitude Logo](http://student.labranet.jamk.fi/~H9142/cf2016/IoTinity_logos/IoTitude_logo.png "IoTitude Logo")
+![](https://github.com/KUMOS/Kumos/blob/master/assets/kumos_logo_horizontal.png)
 
 <!--This wiki-document's structure is based upon the following source.
 http://www.cs.tut.fi/ohj/dokumenttipohjat/pohjat/suunnittelu/hytt_drsuunnittelu.doc
