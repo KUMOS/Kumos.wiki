@@ -28,6 +28,6 @@ We started to investigate what caused our Slaves to crash overnight. We did not 
 Here is a picture of our Server Room arrangement.
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/server.png)
 ***
-Business model, 1st version
+Business model, 1st version, in finnish
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/business_model.png)  
 ***
