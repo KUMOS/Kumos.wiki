@@ -48,9 +48,11 @@ This chapter gives an overview of the design.
 ##1.1 The Purpose and coverage
 <!--
 Introducing the purpose of this document and giving answer to the following questions: Why it has been made? For what purpose it has been made for? Who is it made for?
-
 A list for all the things that are examined in the document; especially if the reader isn't used to reading design documents.
 -->
+This documentation is the official Technical Documentation of the Kumos Cloud Services. Technical Documentation is about Kumos' part in the Project during the summer of 2016.
+
+This documentation shall have all needed information about Kumos' Cloud Services during the Project, how it was made, maintained and used
 
 ##1.2 Product and the environment
 <!--
