@@ -61,6 +61,8 @@ Technical Documentation is public, designed to guide users to a better understan
 Product name, purpose and goals. Cover product's work environment generally: for example, PC, Windows98 and local network.
 -->
 
+The product
+
 ##1.3 Definitions, notations and abbreviations
 <!--
 Explaining all the words and concepts (in alphabetical order), that aren't familiar with the reader(s), or can that cause confusion. It is preferred that these words and concepts are introduced in alphabetical order. For example from ASCII-character set it is defined whether it is 7-bit (e.g ISO 10646) or 8-bit (e.g ISO 8859-1).
@@ -146,9 +148,6 @@ E.g class and event sequence charts can be used to clarify the description.
 This section portrays in great detail the software's division into subsystems, programs, processes, modules, packages and/or classes. Also communication between the modules is depicted by event sequence charts. "Premade parts", aka parts that are from elsewhere "as is" or as edited, should be separated from the modules. These matters can be depicted in e.g a module chart with different emphasis.
 Here you can also show different naming conventions, references to style guide etc. all things that are related to the implementation of the modules.
 -->
-
-### 3.2.1 KaMU activation process
-
 
 ##3.3 Database architecture
 <!--
