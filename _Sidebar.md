@@ -1,1 +1,0 @@
-![](https://github.com/KUMOS/Kumos/blob/master/assets/kumos_logo.png)
