@@ -52,7 +52,9 @@ A list for all the things that are examined in the document; especially if the r
 -->
 This documentation is the official Technical Documentation of the Kumos Cloud Services. Technical Documentation is about Kumos' part in the Project during the summer of 2016.
 
-This documentation shall have all needed information about Kumos' Cloud Services during the Project, how it was made, maintained and used
+This documentation shall have all needed information about Kumos' Cloud Services during the Project, how it was constructed, maintained and used.
+
+Technical Documentation is public, designed to guide users to a better understanding of what the Project was all about. We specialize in Kumos in this documentation, but other teams, IoTitude being the 'client' and Overflow as the operator, are also mentioned in the process. 
 
 ##1.2 Product and the environment
 <!--
