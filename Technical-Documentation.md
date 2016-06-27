@@ -61,12 +61,16 @@ Technical Documentation is public, designed to guide users to a better understan
 Product name, purpose and goals. Cover product's work environment generally: for example, PC, Windows98 and local network.
 -->
 
-The product
+The product is a Cloud Service, designed to function as a platform for other services, such as Kaa, Baasbox and Cassandra. These services are used by IoTitude for their own applications. Our goal is to provide a stable, fast and reliable Cloud for our customers.
+
+Working environment is a Cloud. Cloud is formed with an amount of machines, acting as Slaves, which all run a Service given to them by Rancher Master. The network for our Cloud is provided by Overflow. The Cloud runs on Ubuntu 14.04 Server version.
 
 ##1.3 Definitions, notations and abbreviations
 <!--
 Explaining all the words and concepts (in alphabetical order), that aren't familiar with the reader(s), or can that cause confusion. It is preferred that these words and concepts are introduced in alphabetical order. For example from ASCII-character set it is defined whether it is 7-bit (e.g ISO 10646) or 8-bit (e.g ISO 8859-1).
 -->
+
+This Technical Documentation shan't contain any difficult words nor concepts. If such should rise up, these words are tried to explain in the place where mentioned. If this is not found satisfying, please contact one of our employees for the matter.
 
 ##1.4 References
 <!--
@@ -85,7 +89,8 @@ e.g database or user interface design could've been separated as an own document
 <!--
 Overview of the document's structure, content and organizing; what each chapter is about. This is important especially if the reader isn't used to reading design documents.  Whether the first chapter is, in its entirety, in the same page as this section (1.5 Document overview) or it is very short, it needs no mention in this section. Instead you can start from chapter 2. Each chapter's content should give more insight about the subject than the chapter's entry in the table of contents. All possible supplements are illustrated here, e.g supplements 1-4 contain system's main class diagrams.
 -->
-<hr>
+
+
 
 # 2. System overview
 <!--
