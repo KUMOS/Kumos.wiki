@@ -49,11 +49,9 @@ This chapter gives an overview of the design.
 Introducing the purpose of this document and giving answer to the following questions: Why it has been made? For what purpose it has been made for? Who is it made for?
 A list for all the things that are examined in the document; especially if the reader isn't used to reading design documents.
 -->
-This documentation is the official Technical Documentation of the Kumos Cloud Services. Technical Documentation is about Kumos' part in the Project during the summer of 2016.
+This documentation is the official Technical Documentation of the Kumos Cloud Services. Technical Documentation is about Kumos' part in the Project during the summer of 2016 and shall contain all needed information about Kumos' Cloud Services during the Project.
 
-This documentation shall have all needed information about Kumos' Cloud Services during the Project, how it was constructed, maintained and used.
-
-Technical Documentation is public, designed to guide users to a better understanding of what the Project was all about. We specialize in Kumos in this documentation, but other teams, IoTitude being the 'client' and Overflow as the SDN (Software Defined Network) operator, are also mentioned in the process. 
+Technical Documentation is public, designed to guide users to a better understanding of what the Project was all about. We specialize in Kumos in this documentation, but other teams, IoTitude being the 'client' and Overflow as the SDN operator, are also mentioned in the process. 
 
 ##1.2 Product and the environment
 <!--
@@ -62,14 +60,22 @@ Product name, purpose and goals. Cover product's work environment generally: for
 
 The product is a Cloud Service, designed to function as a platform for other services, such as Kaa, Baasbox and Cassandra. These services are used by IoTitude for their own applications. Our goal is to provide a stable, fast and reliable Cloud for our customers.
 
-Working environment is a Cloud, made with Rancher. Cloud is formed with an amount of machines, acting as Slaves, which all run a Service given to them by Rancher Master. The network for our Cloud is provided by Overflow. The Cloud runs on Ubuntu 14.04 Server version.
+Working environment is a Cloud, constructed around Rancher. Cloud is formed with an amount of machines, acting as Slaves, which all run a Service given to them by Rancher Master. The network for our Cloud is provided by Overflow. The Cloud runs on Ubuntu 14.04 Server version.
 
 ##1.3 Definitions, notations and abbreviations
 <!--
 Explaining all the words and concepts (in alphabetical order), that aren't familiar with the reader(s), or can that cause confusion. It is preferred that these words and concepts are introduced in alphabetical order. For example from ASCII-character set it is defined whether it is 7-bit (e.g ISO 10646) or 8-bit (e.g ISO 8859-1).
 -->
 
-This Technical Documentation shan't contain any difficult words nor concepts. If such should rise up, these words are explained in the place where mentioned.
+Technical Documentation contains some words and concepts that may not be so obvious. Therefore this chapter includes the definitions of the unfamiliar words and concepts in alphabetic order.
+
+- Words and Concepts
+  - SDN
+    - Software Defined Network, network can be configured with a software
+  - Rancher
+    - Rancher 1.0.0 - 1.1.0, a technology used to construct the Cloud and maintain it
+  - Docker
+    - Docker
 
 <!--
 ##1.4 References
