@@ -11,10 +11,10 @@ Kumos is all about the Cloud. We specialize in designing, developing and maintai
 
 | What is it | Document to examine |
 |----|----|
-| Planning the Cloud | [Planning documentation](Planning) |
-| Executing the Cloud | [Executive documentation](Executing) |
-| Finding the Bugs | [Bug documentation](Bug-report) |
-| Explaining the Techs | [Technical Documentation](Technical-Documentation) |
+| Planning the Cloud | [Planning Documentation](Planning) |
+| Executing the Cloud | [Executive Documentation](Executing) |
+| Finding the Bugs | [Bug Documentation](Bug-report) |
+| Explaining the Techs | [**Technical Documentation**](Technical-Documentation) |
 ***
 ## Employees of Kumos
 Kumos has four hard-working employees, who want to make the best Cloud ever.
