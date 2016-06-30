@@ -96,6 +96,8 @@ e.g database or user interface design could've been separated as an own document
 Overview of the document's structure, content and organizing; what each chapter is about. This is important especially if the reader isn't used to reading design documents.  Whether the first chapter is, in its entirety, in the same page as this section (1.5 Document overview) or it is very short, it needs no mention in this section. Instead you can start from chapter 2. Each chapter's content should give more insight about the subject than the chapter's entry in the table of contents. All possible supplements are illustrated here, e.g supplements 1-4 contain system's main class diagrams.
 -->
 
+***
+
 # 2. System overview
 <!--
 Chapter presents an overview of the system that is being established, introduction to the client's environment and application area.
@@ -125,7 +127,7 @@ Describing the setup environment, where the system runs. e.g what peripheral dev
 
 The Cloud is formed with an amount of machines, which all have Ubuntu 14.04 Server version installed. The Rancher is installed on the machines, along with the Docker for container usage. One of the machines acts as a Rancher Master, while the others are the Slaves, which actually run the services. The Slaves are expected to be stable in order to achieve a good Cloud Infrastructure. All of this can be done with just one script, which installs Ubuntu 14.04 Server, Docker and Rancher.
 
-The network is provided by SDN operator Overflow. Network comes through Kumos' router and goes to DHCP machine
+The network is provided by SDN operator Overflow. Network comes through Kumos' router and goes to DHCP machine, which then continues to the switch. The switch provides the network to all Rancher machines. Another cable comes from the same operator, but is not connected to router nor DHCP machine, and connects to a computer, which acts as a 'client machine' for testing purposes.
 
 ##2.4 Software-environment
 <!--
