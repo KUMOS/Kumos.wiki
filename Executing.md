@@ -18,12 +18,14 @@ Netboot was one of the biggest things on the agenda. Our dream was to install Li
 
 During this week we also made the Server Room look like a real Server Room. We rearranged some computers to create an illusion about a real Server Room. It was just an illusion though. The rest of this third week was about making the Netboot work correctly and examine Kaa-in-the-Container possibilities. Third week was coming to an end and the first review was just around the corner.
 ***
-## Sprint 2
+## Sprint 2 and 3
 The second Sprint started on the next Monday with a review of the Sprint 1. In the morning we discovered that half of our Rancher-Slaves were down, again. We rebooted them up again so that we could show some kind of Demo about our work we had accomplished during the first weeks. The review went well and soon it was time to start thinking about the coming Sprint, the Sprint 2.
 
 The second Sprint started by breaking almost everything. We noticed that the Rancher had some difficulties keeping our Slaves alive over the night. Every morning we faced the broken Slaves and we had to reboot them, which also made them lose all of their Services and not only that, but also removing all the contents from the Hard Drive.
 
 We started to investigate what caused our Slaves to crash overnight. We did not find any connections between the ones that had crashed, but still they managed to do it. All Slaves had the same OS though, except one, which still had manual installation of Ubuntu 14.04 from the second week. All other slaves had GRML installed. We thought that this OS might have something to do with our crashed Slaves. We found many potential possibilities for our new OS, but the problem was to find the correct one. We tried the UbuntuServerOS, but this did not make it much better. A few errors later we finally tried RancherOS and this seemed to work fine, but it had issues detecting it's hard drives. Soon we found out that RancherOS really wasn't the one for us. It did not work correctly with our PXE booting, which was supposed to make it into Slave, but it did not.
+
+We returned to Ubuntu 14.04 Server version and found it the best we could get. Our Server was now as good as it would ever be and with a special automatic booting system it was quite effective. This automatic boot was designed to boot a Slave that was trying to reconnect to Rancher Master. After booting the Slave would rise again and connect to the Rancher Master.
 ***
 Here is a picture of our Server Room arrangement.
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/server.png)
