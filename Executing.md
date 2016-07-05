@@ -1,7 +1,7 @@
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/goodpic_smaller_reso.png)
 
 ## Documentation about Execution
-This page contains the documentation about our part in the Project. It shall tell you how the Cloud was made and managed.
+This page contains the unofficial documentation about our part in the Project. It shall tell you how the Cloud was constructed and managed.
 ***
 ## Sprint 1
 On this second week of Project we finally had access to our Server Room. We started of by installing Ubuntu 14.04 to six computers and got them running fine. Next job was to install Docker and Rancher services to our machines. This was all done manually, so it took a good long time to do. 
