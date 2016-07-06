@@ -46,3 +46,12 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Possible fixes
     - Script that reboots the Slave automatically, while Network is not reachable
     - Manual reboot of the Slave
+
+- **Bug no. 5 - Slave keeps removing itself from Rancher**
+  - Where or when found
+    - Found while removing Slave from Rancher
+  - Description
+    - Slave is stuck with removing cycle
+    - Slave is removed but still removing at the same time
+  - Possible fixes
+    - Setting up a new Rancher environment
