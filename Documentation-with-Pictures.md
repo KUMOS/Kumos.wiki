@@ -3,3 +3,5 @@
 This page contains documentation in picture form. Some fine pictures from the Project and, especially from Kumos HQ, can be found on this very page.
 ***
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/_20160705_223444.JPG)
+***
+![](https://github.com/KUMOS/Kumos/blob/master/assets/taulu.png)
