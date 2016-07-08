@@ -134,7 +134,21 @@ The network is provided by SDN operator Overflow. Network comes through Kumos' r
 Describing the system's software-environment with exact versions: operating system, compiler, other tools, database software, data communications software, internet browser, connections with other software and applications as well as other programs that are running simultaneously with the system. Explaining the developing- and testing environment if necessary.
 -->
 
-Our Software environment is described below in a list form.
+Our Software environment for the Cloud is described below in a list form.
+
+**Software environment**
+- Operating system
+  - Linux Ubuntu 14.04 Server version
+- Used tools
+  - Rancher v1.0.0 and v1.1.0
+  - Docker Engine v1.11.1 - v1.11.2 and Docker Compose v1.7.0
+- Database software
+  - No real database, all data used to form the Cloud can be found in Github.
+- Data communications software
+  - We use Github to transfer our data between machines and to construct the Cloud.
+- Internet browser
+  - Both Mozilla Firefox v47.0 and Google Chrome v51.0 were used.
+
 
 
 ##2.5 Solution's essential preconditions
