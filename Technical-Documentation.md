@@ -127,12 +127,15 @@ Describing the setup environment, where the system runs. e.g what peripheral dev
 
 The Cloud is formed with an amount of machines, which all have Ubuntu 14.04 Server version installed. The Rancher is installed on the machines, along with the Docker for container usage. One of the machines acts as a Rancher Master, while the others are the Slaves, which actually run the services. The Slaves are expected to be stable in order to achieve a good Cloud Infrastructure. All of this can be done with just one script, which installs Ubuntu 14.04 Server, Docker and Rancher.
 
-The network is provided by SDN operator Overflow. Network comes through Kumos' router and goes to DHCP machine, which then continues to the switch. The switch provides the network to all Rancher machines. Another cable comes from the same operator, but is not connected to router nor DHCP machine, and connects to a computer, which acts as a 'client machine' for testing purposes.
+The network is provided by SDN operator Overflow. Network comes through Kumos' router and goes to DHCP machine, which then continues to the switch. The switch provides the network to all Rancher machines. Another cable comes from the same operator and connects straight to a computer, which acts as a 'client machine' for testing purposes.
 
 ##2.4 Software-environment
 <!--
 Describing the system's software-environment with exact versions: operating system, compiler, other tools, database software, data communications software, internet browser, connections with other software and applications as well as other programs that are running simultaneously with the system. Explaining the developing- and testing environment if necessary.
 -->
+
+Our Software environment is described below in a list form.
+
 
 ##2.5 Solution's essential preconditions
 <!--
