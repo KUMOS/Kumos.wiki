@@ -56,9 +56,9 @@ Technical Documentation is public, designed to guide users to a better understan
 <!--
 Product name, purpose and goals. Cover product's work environment generally: for example, PC, Windows98 and local network.
 -->
-The product is a Cloud Service, designed to function as a platform for other services, such as Kaa, Baasbox and Cassandra. These services are used by IoTitude for their own applications. Our goal is to provide a stable, fast and reliable Cloud for our customers.
+The product is a Cloud Service, designed to function as a platform for other services, such as Kaa, Baasbox and Cassandra. These services are used by IoTitude for their own applications. Kumos' goal is to provide a stable, fast and reliable Cloud for the customers.
 
-Working environment is a Cloud, constructed around Rancher. Cloud is formed with an amount of machines, acting as Slaves, which all run a Service given to them by Rancher Master. The network for our Cloud is provided by Overflow. The Cloud runs on Ubuntu 14.04 Server version.
+Working environment is a Cloud, constructed around Rancher. Cloud is formed with an amount of machines, acting as Slaves, which all run a Service given to them by Rancher Master. The network for the Cloud is provided by Overflow. The Cloud runs on Ubuntu 14.04 Server version.
 
 ##1.3 Definitions, notations and abbreviations
 <!--
@@ -134,7 +134,7 @@ The network is provided by SDN operator Overflow. Network comes through Kumos' r
 Describing the system's software-environment with exact versions: operating system, compiler, other tools, database software, data communications software, internet browser, connections with other software and applications as well as other programs that are running simultaneously with the system. Explaining the developing- and testing environment if necessary.
 -->
 
-Our Software environment for the Cloud is described below in a list form.
+The Software environment for the Cloud is described below in a list form.
 
 **Software environment**
 - Operating system
@@ -145,16 +145,18 @@ Our Software environment for the Cloud is described below in a list form.
 - Database software
   - No real database, all data used to form the Cloud can be found in Github.
 - Data communications software
-  - We use Github to transfer our data between machines and to construct the Cloud.
+  - We use Github to transfer data between machines and to construct the Cloud.
 - Internet browser
   - Both Mozilla Firefox v47.0 and Google Chrome v51.0 were used.
 
+The Cloud functions as a platform for the services needed by IoTitude. The services communicate with each other, for example Kaa and Cassandra need to be able to communicate together in order to work properly. All communications are handled with links between the containers in the Rancher environment. All needed services run simultaneously on the Rancher Slaves and therefore the links between them is established and maintained correctly.
 
-
-##2.5 Solution's essential preconditions
+##2.5 Solutions essential preconditions
 <!--
 Mentioning the essential preconditions. They are often demands of the client. They can be e.g implementing equipment, software, laws or regulations, response time, legitimacy, security and programming language. Here can be also mentioned a guide to the document and the code's comments, variables and functions.
 -->
+
+The essential preconditions 
 
 <!--
 ##2.6 Contracts and standards
