@@ -156,7 +156,21 @@ The Cloud functions as a platform for the services needed by IoTitude. The servi
 Mentioning the essential preconditions. They are often demands of the client. They can be e.g implementing equipment, software, laws or regulations, response time, legitimacy, security and programming language. Here can be also mentioned a guide to the document and the code's comments, variables and functions.
 -->
 
-The essential preconditions 
+Some demands for the Cloud Service were made by the client IoTitude. The demands for the Kumos' Cloud are described below in a list form.
+
+**Essential preconditions**
+- Equipment
+  - No restrictions were made about the equipment. Used machines were basic computers from the Server Room.
+- Software
+  - Only restrictions were that the Cloud would use Rancher and also run on Linux operating system. The Cloud Service was also supposed to be stable.
+- Laws and regulations
+  - No laws nor regulations were separately made, the Cloud was constructed under normal Project standards.
+- Response time
+  - Response time was demanded to be as quick as the Rancher could be. No real response times were given.
+- Security
+  - Demands were made about the security of the Cloud. It was made to be safe environment for the IoTitude to work with. No outsiders were allowed inside the Cloud.
+- Programming language
+  - No demands were given of the programming language, Python was mainly used when such was needed.
 
 <!--
 ##2.6 Contracts and standards
