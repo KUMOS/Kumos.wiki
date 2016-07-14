@@ -185,6 +185,8 @@ Here they can be mentioned by name and in section 1.5 their source in full detai
 This is the designing document's most important section. This chapter holds all the things that everyone working with the implementation of the system must know and understand. Chapter depicts (with justification), among other things, designing principles, technology choices and software architecture in general. Dividing into subsections in the way this chapter presents might not be the most optimal, instead it should be considered what would be the most rational order to presenting the contents of this chapter. E.g sections 3.1 and 3.2 should be merged sometimes.
 -->
 
+This section shall describe the architecture of the Cloud Service.
+
 ##3.1 Designing principles
 <!--
 This section represents the "basic philosophy" of the implementation of the system that is being developed. Philosophy defines a simple set of basic concepts and rules, by which some of the designing decisions of the present and future are made. Basic concepts and rules can be related to some of the section 3.2's architecture description's essential modules so firmly, that their description should be moved here (or even merge sections 3.1 and 3.2). Technology choices and be part of the "rules" as well. Philosophy can be thought as containing the things about the system's implementation that are most likely going stay unchanged during the whole project. Philosophy eases communication between the executors and standardize the designing solutions in different parts of the system. For example:
@@ -197,6 +199,8 @@ Application module level's modules are either passive (libraries) or active (pro
 For each external abortion source, an active application module which handles abortion is defined.
 E.g class and event sequence charts can be used to clarify the description.
 -->
+
+
 
 ##3.2 Software architecture, modules and processes.
 <!--
