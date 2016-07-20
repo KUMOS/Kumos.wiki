@@ -62,5 +62,14 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Description
     - One Cassandra container for Kaa keeps restarting constantly.
   - Possible fixes
-    - None found.
+    - Use Cassandra as a sidekick for Kaa.
     - Problem could be with our Docker Compose.
+
+- **Bug no. 7 - Cassandra and Kaa communication error**
+  - Where or when found
+    - Bug found while trying to push data to tables in Cassandra.
+  - Description
+    - Cassandra creates tables correctly, but data cannot find its way into them.
+  - Possible fixes
+    - Probably nothing to do with our config.
+    - Could be something wrong with either Kaa or Cassandra, links should work fine.
