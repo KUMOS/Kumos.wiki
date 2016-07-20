@@ -59,6 +59,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
 - **Bug no. 6 - Cassandra container keeps restarting**
   - Where or when found
     - Bug found while watching the containers in Rancher.
+    - This only happened when multiple containers activated.
   - Description
     - One Cassandra container for Kaa keeps restarting constantly.
   - Possible fixes
