@@ -67,9 +67,8 @@ This page contains all the bugs we have found, bugs to be found and even the non
 
 - **Bug no. 7 - Cassandra and Kaa communication error**
   - Where or when found
-    - Bug found while trying to push data to tables in Cassandra.
+    - Error found while trying to push data to tables in Cassandra.
   - Description
     - Cassandra creates tables correctly, but data cannot find its way into them.
   - Possible fixes
-    - Probably nothing to do with our config.
-    - Could be something wrong with either Kaa or Cassandra, links should work fine.
+    - Probably nothing to do with our config. Could be something wrong with either Kaa or Cassandra, links should work fine between them, because it does create the tables as it should.
