@@ -246,6 +246,8 @@ insurance aspects
 safety aspects
 -->
 
+As databases for our Cloud we use Github, DockerHub and Ubuntu-servers.
+
 ##3.4 Error and exception handling
 <!--
 Error and exception handling on a general (architectural) level. In chapter 4 it is depicted in detail on a modular level.
