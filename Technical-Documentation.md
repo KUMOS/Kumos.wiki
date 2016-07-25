@@ -19,11 +19,10 @@ Thank you for the original creators!-->
 [2.4 Software-environment](#24-software-environment)  
 [2.5 Solution's essential preconditions](#25-solutions-essential-preconditions)  
 [2.6 Contracts and standards](#26-contracts-and-standards)  
-####[3. Description of the Architecture](#3-description-of-the-architecture)
-[3.1 Designing principles](#31-designing-principles)  
-[3.2 Software architecture, modules and processes](#32-software-architecture-modules-and-processes)  
-[3.3 Database architecture](#33-database-architecture)  
-[3.4 Error and exception handling](#34-error-and-exception-handling)  
+####[3. Description of the Architecture](#3-description-of-the-architecture) 
+[3.1 Software architecture, modules and processes](#31-software-architecture-modules-processes-and-designing-principles)  
+[3.2 Database architecture](#33-database-architecture)  
+[3.3 Error and exception handling](#34-error-and-exception-handling)  
 ####[4. Module/Class/Process-descriptions](#4-moduleclassprocess-descriptions)
 [4.1 Module X (of each module, an own subsection 4.i)](#41-module-x-of-each-module-an-own-subsection4.i)  
 [4.1.1 Module overview](#411-module-overview)  
@@ -196,8 +195,8 @@ This is the designing document's most important section. This chapter holds all 
 
 The following chapters will contain overview of the architecture of our Cloud hardware, software and services. 
 
-##3.1 Designing principles
 <!--
+##3.1 Designing principles
 This section represents the "basic philosophy" of the implementation of the system that is being developed. Philosophy defines a simple set of basic concepts and rules, by which some of the designing decisions of the present and future are made. Basic concepts and rules can be related to some of the section 3.2's architecture description's essential modules so firmly, that their description should be moved here (or even merge sections 3.1 and 3.2). Technology choices and be part of the "rules" as well. Philosophy can be thought as containing the things about the system's implementation that are most likely going stay unchanged during the whole project. Philosophy eases communication between the executors and standardize the designing solutions in different parts of the system. For example:
 
 Control system is implemented in a micro controller without operating system support.
@@ -210,7 +209,7 @@ E.g class and event sequence charts can be used to clarify the description.
 -->
 
 
-##3.2 Software architecture, modules and processes.
+##3.1 Software architecture, modules, processes and designing principles.
 <!--
 This section portrays in great detail the software's division into subsystems, programs, processes, modules, packages and/or classes. Also communication between the modules is depicted by event sequence charts. "Premade parts", aka parts that are from elsewhere "as is" or as edited, should be separated from the modules. These matters can be depicted in e.g a module chart with different emphasis.
 Here you can also show different naming conventions, references to style guide etc. all things that are related to the implementation of the modules.
@@ -223,7 +222,7 @@ In addition there is a server with DHCP and PXEboot services and one computer wi
 
 We provide expertise with Docker containers and their deployment to Rancher environment to all our customers. 
 
-##3.3 Database architecture
+##3.2 Database architecture
 <!--
 This section presents files and databases, division into files and/or databases, links between files and databases, the organizing of files and databases, used database software (if there is), protection, recovery, insurance, maintenance, administration. Structure of the files and databases should be described (e.g charts aka relation depictions, if the implementation is done via relational database). In the design document, data content descriptions are converted into descriptions of the physical database. E.g when using a relational database, all the possible inheritance- and other relations of the definition document's data content are "unpacked" here. Also all the indexes required for the navigation are defined. Based of the description, one should be able to write the database when creating the necessary SQL-language's, create table- and create index- statements. Database solutions and files are depicted:
 
@@ -248,7 +247,7 @@ safety aspects
 
 As databases for our Cloud we use Github, DockerHub and Ubuntu-servers.
 
-##3.4 Error and exception handling
+##3.3 Error and exception handling
 <!--
 Error and exception handling on a general (architectural) level. In chapter 4 it is depicted in detail on a modular level.
 Error message texts should be attached in the design phase (it would be better to think about them already in definition phase). In regards of exception handling, following matters should be taken into consideration:
