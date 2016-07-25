@@ -22,19 +22,20 @@ Next we shall see what Technologies we are about to use in the future. Technolog
      - PfSense
     - Software
      - Docker
-     - Rancher
-       - Cassandra
-       - Zeppelin
-       - Kaa
-       - Zookeeper
-       - BaasBox
-       - Jenkins
-       - MariaDB
+     - Rancher 
+        - Cassandra
+        - Zeppelin
+        - Kaa
+        - Zookeeper
+        - BaasBox
+        - Jenkins
+        - MariaDB
     - The following were used in PXEboot:
-     - Dnsmasq
-     - Nfs-kernel-server
-     - Xinet/Xinet-hd
-     - Tftp-hpa
+      - Dnsmasq
+      - Nfs-kernel-server
+      - Xinet/Xinet-hd
+      - Tftp-hpa
+
 ***
 
 Next you'll see the Topology of our Server. This set is valid until further notice.
