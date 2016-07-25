@@ -21,5 +21,5 @@ This page contains documentation in picture form. Some fine pictures from the Pr
 
 ***
 
-***The beautiful artwork of Visa***
+***The beautiful artwork of our artists***
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/taulu.png)
