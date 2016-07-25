@@ -19,7 +19,7 @@ Thank you for the original creators!-->
 [2.4 Software-environment](#24-software-environment)  
 [2.5 Solution's essential preconditions](#25-solutions-essential-preconditions)  
 [2.6 Contracts and standards](#26-contracts-and-standards)  
-####[3. Description of the Architecture](#3-description-of-the-architecture) 
+####[3. Description of the Architecture](#30-description-of-the-architecture) 
 [3.1 Software architecture, modules and processes](#31-software-architecture-modules-processes-and-designing-principles)  
 [3.2 Database architecture](#32-database-architecture)  
 [3.3 Error and exception handling](#33-error-and-exception-handling)   
