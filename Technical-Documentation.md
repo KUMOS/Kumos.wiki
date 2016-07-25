@@ -148,6 +148,15 @@ The Software environment for the Cloud is described below in a list form.
   - We use Github to transfer data between machines and to construct the Cloud.
 - Internet browser
   - Both Mozilla Firefox v47.0 and Google Chrome v51.0 were used.
+- Services that are run in the Cloud. There were various versions of each.
+  - Cassandra
+  - Kaa
+     - MariaDB
+     - Zookeeper
+  - Zeppelin
+  - BaasBox
+  - Jenkins
+  - Wordpress
 
 The Cloud functions as a platform for the services needed by IoTitude. The services communicate with each other, for example Kaa and Cassandra need to be able to communicate together in order to work properly. All communications are handled with links between the containers in the Rancher environment. All needed services run simultaneously on the Rancher Slaves and therefore the links between them is established and maintained correctly.
 
@@ -185,7 +194,7 @@ Here they can be mentioned by name and in section 1.5 their source in full detai
 This is the designing document's most important section. This chapter holds all the things that everyone working with the implementation of the system must know and understand. Chapter depicts (with justification), among other things, designing principles, technology choices and software architecture in general. Dividing into subsections in the way this chapter presents might not be the most optimal, instead it should be considered what would be the most rational order to presenting the contents of this chapter. E.g sections 3.1 and 3.2 should be merged sometimes.
 -->
 
-This section shall describe the architecture of the Cloud Service.
+The following chapters will contain overview of the architecture of our Cloud hardware, software and services. 
 
 ##3.1 Designing principles
 <!--
@@ -201,12 +210,18 @@ E.g class and event sequence charts can be used to clarify the description.
 -->
 
 
-
 ##3.2 Software architecture, modules and processes.
 <!--
 This section portrays in great detail the software's division into subsystems, programs, processes, modules, packages and/or classes. Also communication between the modules is depicted by event sequence charts. "Premade parts", aka parts that are from elsewhere "as is" or as edited, should be separated from the modules. These matters can be depicted in e.g a module chart with different emphasis.
 Here you can also show different naming conventions, references to style guide etc. all things that are related to the implementation of the modules.
 -->
+
+
+The basis of our Cloud is a cluster of PCs in a private subnet. Hardware is be provided to us by JAMK and consists of few dozen desktop computers. Atop of these computers we will run Rancher Cloud. One of the computers will act as a Rancher master and rest will be slaves. 
+
+In addition there is a server with DHCP and PXEboot services and one computer will act as an router. In the Rancher cloud we provide following services to IoTitude: Kaa, Cassandra, Baasbox and access to Rancher administration tools. All data traffic goes through Overflow's SDN network and with their co-operation we provide domain names to the services. 
+
+We provide expertise with Docker containers and their deployment to Rancher environment to all our customers. 
 
 ##3.3 Database architecture
 <!--
