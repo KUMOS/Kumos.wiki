@@ -13,28 +13,28 @@ To be more precise, we did find almost everything we needed from the Rancher Cat
 
 Next we shall see what Technologies we are about to use in the future. Technologies are described below.
 - Used Technologies
-  - Operating Systems
-    - RancherOS
-    - GRML
-    - Ubuntu 14.04.4 Desktop-version
-    - Ubuntu 14.04.4 Server-version
-    - Cisco Internetwork Operating System
-    - PfSense
-   - Software
-    - Docker
-    - Rancher
-      - Cassandra
-      - Zeppelin
-      - Kaa
-      - Zookeeper
-      - BaasBox
-      - Jenkins
-      - MariaDB
-   - The following were used in PXEboot:
-    - Dnsmasq
-    - Nfs-kernel-server
-    - Xinet/Xinet-hd
-    - Tftp-hpa
+   - Operating Systems
+     - RancherOS
+     - GRML
+     - Ubuntu 14.04.4 Desktop-version
+     - Ubuntu 14.04.4 Server-version
+     - Cisco Internetwork Operating System
+     - PfSense
+    - Software
+     - Docker
+     - Rancher
+       - Cassandra
+       - Zeppelin
+       - Kaa
+       - Zookeeper
+       - BaasBox
+       - Jenkins
+       - MariaDB
+    - The following were used in PXEboot:
+     - Dnsmasq
+     - Nfs-kernel-server
+     - Xinet/Xinet-hd
+     - Tftp-hpa
 ***
 
 Next you'll see the Topology of our Server. This set is valid until further notice.
