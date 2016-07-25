@@ -27,7 +27,6 @@ Thank you for the original creators!-->
 ####[5. Abandoned implementation options](#5-abandoned-implementation-options)
 ####[6. Thoughts on follow-up development](#6-thoughts-on-follow-up-development)
 ####[7. Additionally: open thoughts](#7-additionally-open-thoughts)
-[]()
 
 ***
 
