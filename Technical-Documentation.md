@@ -22,14 +22,8 @@ Thank you for the original creators!-->
 ####[3. Description of the Architecture](#3-description-of-the-architecture) 
 [3.1 Software architecture, modules and processes](#31-software-architecture-modules-processes-and-designing-principles)  
 [3.2 Database architecture](#32-database-architecture)  
-[3.3 Error and exception handling](#33-error-and-exception-handling)  
-####[4. Module/Class/Process-descriptions](#4-moduleclassprocess-descriptions)
-[4.1 Module X (of each module, an own subsection 4.i)](#41-module-x-of-each-module-an-own-subsection4.i)  
-[4.1.1 Module overview](#411-module-overview)  
-[4.1.2. Interface in general](#412-interface-in-general)  
-[4.1.3 Interface functions](#413-interface-functions)  
-[4.1.4 Implementation of the module](#414-implementation-of-the-module)  
-[4.1.5 Error handling](#415-error-handling)  
+[3.3 Error and exception handling](#33-error-and-exception-handling)   
+####[4. Prefabricated parts and special technical solutions](#4-prefabricated-parts-and-special-technical-solutions)
 ####[5. Abandoned implementation options](#5-abandoned-implementation-options)
 ####[6. Thoughts on follow-up development](#6-thoughts-on-follow-up-development)
 ####[7. Additionally: open thoughts](#7-additionally-open-thoughts)
@@ -263,26 +257,23 @@ error message texts. Execution in abnormal situations belongs to the definition 
 
 ***
 
-# 4. Module/Class/Process-descriptions
 <!--
+# 4. Module/Class/Process-descriptions
 This chapter's chapter structure is designed to fit the program's architecture: If one-dimensional division is enough, the portrayed method should be used (4.1 Module X, 4.2 Module Y...). If the program is divided e.g in packages, which contain several classes, it is recommended to make an own section for each package, whose subsection each class is described.
 In extensive undertakings each package's or subsystem's internal structure is written on a separate design document. Of each module their function, connections to other parts, interface and implementation aspects are presented. Technical details must be explained so thoroughly, that by their description you can perform module testing as black box testing.
--->
 
 ##4.1 Module X (of each module, an own subsection 4.i)
 
 ###4.1.1 Module overview
-<!--
+
 Module name: module type: (class, function, process, package, subsystem, library) Overview: short description of the module - why does it exist, what it does. Clients: what/which types of parts of the system need this part's services (in case of a general use component this section is missing). Relations and connections to other modules: Short description, how the module takes advantage of other modules and services in its environment (can often be merged into overview).
--->
 
 ###4.1.2. Interface in general
-<!--
+
 General description of the services and interface functions the module provides (e.g handling of error situations). In some cases it is recommended to give examples of module's usage by describing the communication between the client and the module e.g via an event-sequence chart. Mentions of the possible public constants of the interface etc. definitions, possible capacity limits and changing them, status info stored by the module etc.
--->
 
 ###4.1.3 Interface functions
-<!--
+
 Here, in each subsection, is described each interface function separately.
 
 Function name
@@ -291,26 +282,24 @@ Operation: what the function does.
 Pre-terms: describe what each program's state has to be before the function call
 Post-terms: describe what each program's state has the be after the function call (side effects?)
 Error situations: exceptions and other error situations, operation when pre-terms do not apply when called.
--->
 
 ###4.1.4 Implementation of the module
-<!--
+
 Can be given orders for implementations when necessary. For example:
 
 Thoughts about the implementation of the inner databases.
 Thoughts about the algorithms that are being used.
 Known possibly re-usable components.
 Whether the module is complex, you can use pseudo code, activity charts etc. A separate module-design document can be made if necessary.
--->
 
 ###4.1.5 Error handling
-<!--
+
 Description of the handling of errors and exceptions on a modular level.
 -->
 
 ***
 
-##5. Prefabricated parts and special technical solutions
+##4. Prefabricated parts and special technical solutions
 <!--
 In the event that there are prefabricated parts or so called external component, the following is reported:
 
@@ -329,7 +318,7 @@ portability or mobility. Especially if some special or deviating method to do so
 
 ***
 
-##6. Abandoned implementation options
+##5. Abandoned implementation options
 <!--
 Thought but abandoned execution options are recommended to document with justifications to some chapter or section with dates. Then the next reader of the document can see the alternative solutions that have been thought of. Also if you are going to read the design document later it can be hard to recall what things had been thought of when creating the system.
 
@@ -338,13 +327,13 @@ In the conclusion of the project, the abandoned implementation options are gathe
 
 ***
 
-##7. Thoughts of follow-up development
+##6. Thoughts of follow-up development
 <!--
 Useful thoughts collected during the project, which aren't designed more accurately or implemented considering the limitations (lack of time, money, resources or skills) of this project. Thoughts on follow-up development should be numbered so that referencing to them would be easier later. Date and proposer's name(initials) help in the post mortem, if the project surprisingly ends up receiving additional funding for follow-up development later. At the end of the project this chapter is collected in the end of the project plan. Thoughts on follow-up development could also be portrayed as an own supplement.
 -->
 
 ***
 
-##8. Additionally: open thoughts
+##7. Additionally: open thoughts
 <!--
 This chapter is unofficial and it shouldn't exist at the end of the project. Open, or things that require resolution, are marked here during the project's lifetime, so that they could be remembered to resolve before document's completion. -->
