@@ -326,6 +326,10 @@ Thought but abandoned execution options are recommended to document with justifi
 In the conclusion of the project, the abandoned implementation options are gathered.
 -->
 
+We tried using GMRL as OS for our Clouds cluster of computers, but they dropped our of our rancher cluster. Rancher also had trouble utilizing PCs hard disks, probably related to GMRL being a linux that is installed in RAM. 
+
+We considered using pfSense as a gateway router, but ended up using Ubuntu-server instead.
+
 ***
 
 ##6. Thoughts of follow-up development
