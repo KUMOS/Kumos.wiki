@@ -352,3 +352,4 @@ Some level of Cyber security would most likely be necessary.
 ##7. Additionally: open thoughts
 <!--
 This chapter is unofficial and it shouldn't exist at the end of the project. Open, or things that require resolution, are marked here during the project's lifetime, so that they could be remembered to resolve before document's completion. -->
+
