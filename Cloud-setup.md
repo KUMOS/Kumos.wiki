@@ -16,7 +16,16 @@ Here is a top-down picture of our Server Room.
 
 The machines used Linux operating system. To be more precise, we used Ubuntu 14.04 Server-version on our the Cloud machines. Computers that were used by us had Ubuntu 14.04 installed, with graphical user interface.
 
-The OS installation was made with PXE boot from our DHCP with a special script, which installed the operating system and made them part of the Rancher environment.
+The OS installation was made with PXE boot from our DHCP with a special script, which installed the operating system and made them part of the Rancher environment. This was done automatically, if the computers boot order was set to netboot.
+
+The script to achieve this can be seen [**here**](https://github.com/KUMOS/Kumos/blob/master/files/ubuntu.preseed) in total 500 rows. The added feature is in the last rows, and can be seen below.
+```
+d-i preseed/late_command string \
+    cd /target; \
+    wget --no-check-certificate https://raw.githubusercontent.com/KUMOS/Kumos/master/files/DockerNA.sh; \
+    chmod +x ./DockerNA.sh; \
+    chroot ./ ./DockerNA.sh
+```
 
 The network for the Cloud came from our operator Overflow. This was connected to our Router machine and then to the DHCP machine. This then continued to switch that distributed the network for all machines.
 
@@ -29,7 +38,7 @@ This is the basic idea at least. The reality can be different, however.
 ## Constructing the Rancher
 Rancher is a special platform to run Docker containers on. This platform is quite new, maybe a few years old, and is still in development. Rancher was chosen as a platform for the Cloud Infrastructure, for it was new and no one knew anything about it.
 
-The script to install Rancher master is shown below. It can be found [here](https://github.com/KUMOS/Kumos/blob/master/files/rancher-master.sh).
+The script to install Rancher master is shown below. It can be found [**here**](https://github.com/KUMOS/Kumos/blob/master/files/rancher-master.sh).
 ```
 sudo apt-get update
 sudo apt-get upgrade -y
