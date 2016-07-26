@@ -3,11 +3,11 @@
 This page contains all the bugs and problems we have encountered that have somewhat affected our work on the Cloud Infrastructure. They are all reported right below this gibberish.
 ***
 ***All the problems/bugs shall be reported like this example below***
-- **Problem/Bug no. # - *name of the bug***
+- **Problem/Bug no. # - *name of the problem/bug***
   - Where or when found
     - *where or when the bug was found*
   - Description
-    - *small description about bug symptoms*
+    - *small description about the symptoms*
   - Possible fixes
     - *what possible fixes were used/can be used*
 
@@ -32,7 +32,7 @@ This page contains all the bugs and problems we have encountered that have somew
 
 - **Problem no. 3 - Unable to connect the web interface of Wordpress using Mozilla Firefox**
   - Where or when found
-    - Bug found during NAT testing.
+    - Found during NAT testing.
   - Description
     - Firefox was unable to connect to Wordpress' web interface over NAT. Possibly due to forcing https instead of http.
   - Possible fixes
@@ -58,7 +58,7 @@ This page contains all the bugs and problems we have encountered that have somew
 
 - **Problem no. 6 - Cassandra container keeps restarting**
   - Where or when found
-    - Bug found while watching the containers in Rancher.
+    - Found while watching the containers in Rancher.
     - This only happened when multiple containers activated.
   - Description
     - One Cassandra container for Kaa keeps restarting constantly.
