@@ -4,7 +4,7 @@
 
 This documentation shall contain information about how the Cloud was constructed. The scripts needed for the Cloud are described here.
 
-Please, see our official [**Technical Documentation**](https://github.com/KUMOS/Kumos/wiki/technical-documentation) for more information about the Project.
+Please, see our official [**Technical Documentation**](https://github.com/KUMOS/Kumos/wiki/technical-documentation) for more information.
 
 ## Setting up the Cloud
 The Cloud was first setup on six computers, which were connected to a switch that was connected to our router and DHCP (Dynamic Host Configuration Protocol). This was soon updated to ten machines, which were setup as the ones before, and soon after this to 12 computers. This last setup was then maintained till the end of the Project.
@@ -13,6 +13,10 @@ Physically the machines were located on four tables next to each other. This was
 
 Here is a top-down picture of our Server Room.
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/server.png)
+
+The machines used Linux operating system. To be more precise, we used Ubuntu 14.04 Server-version on our the Cloud machines. Computers that were used by us had Ubuntu 14.04 installed, with graphical user interface.
+
+The OS installation was made with PXE boot from our DHCP with a special script, which installed the operating system and made them part of the Rancher environment.
 
 The network for the Cloud came from our operator Overflow. This was connected to our Router machine and then to the DHCP machine. This then continued to switch that distributed the network for all machines.
 
@@ -47,3 +51,5 @@ sudo apt-get update
 sudo apt-get install docker-engine -y
 sudo docker run -d --restart=always -p 8080:8080 rancher/server:latest
 ```
+
+As you can see from the script, on the last row we make container of the Rancher master. This container runs on one computer. Multiple masters were not tested and something bad could happen, should this happen at some point.
