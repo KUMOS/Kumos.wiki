@@ -337,6 +337,16 @@ We considered using pfSense as a gateway router, but ended up using Ubuntu-serve
 Useful thoughts collected during the project, which aren't designed more accurately or implemented considering the limitations (lack of time, money, resources or skills) of this project. Thoughts on follow-up development should be numbered so that referencing to them would be easier later. Date and proposer's name(initials) help in the post mortem, if the project surprisingly ends up receiving additional funding for follow-up development later. At the end of the project this chapter is collected in the end of the project plan. Thoughts on follow-up development could also be portrayed as an own supplement.
 -->
 
+With more resources it would be interesting to try a decentralized cluster with multiple locations of Ranchers slaves. 
+
+Getting rid of the single point of failure in Ranchers master would be important.
+
+General automating of service deployment. 
+
+Competent utilization of Cassandra. 
+
+Some level of Cyber security would most likely be necessary. 
+
 ***
 
 ##7. Additionally: open thoughts
