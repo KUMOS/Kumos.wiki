@@ -1,9 +1,9 @@
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/bugs.png)
 ***
-This page contains all the bugs we have found, bugs to be found and even the non-existing bugs that have somewhat affected our work on the Cloud Infrastructure. All the bugs are reported right below this gibberish.
+This page contains all the bugs and problems we have encountered that have somewhat affected our work on the Cloud Infrastructure. They are all reported right below this gibberish.
 ***
-***All the bugs shall be reported like this example below***
-- **Bug no. # - *name of the bug***
+***All the problems/bugs shall be reported like this example below***
+- **Problem/Bug no. # - *name of the bug***
   - Where or when found
     - *where or when the bug was found*
   - Description
@@ -13,7 +13,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
 
 **Don't remove this one!**
 ***
-### Reported bugs
+### Reported problems/bugs
 - **Bug no. 1 - GRML unable to install with PXE boot**
   - Where or when found
     - Bug found during PXE boot.
@@ -30,7 +30,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Possible fixes
     - None.
 
-- **Bug no. 3 - Unable to connect the web interface of Wordpress using Mozilla Firefox**
+- **Problem no. 3 - Unable to connect the web interface of Wordpress using Mozilla Firefox**
   - Where or when found
     - Bug found during NAT testing.
   - Description
@@ -38,7 +38,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Possible fixes
     - Chancing port used by Wordpress.
 
-- **Bug no. 4 - Slave keeps reconnecting the Rancher**
+- **Problem no. 4 - Slave keeps reconnecting the Rancher**
   - Where or when found
     - Found while watching the Rancher.
   - Description
@@ -47,7 +47,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
     - Script that reboots the Slave automatically, while Network is not reachable.
     - Manual reboot of the Slave.
 
-- **Bug no. 5 - Slave keeps removing itself from Rancher**
+- **Problem no. 5 - Slave keeps removing itself from Rancher**
   - Where or when found
     - Found while removing Slave from Rancher.
   - Description
@@ -56,7 +56,7 @@ This page contains all the bugs we have found, bugs to be found and even the non
   - Possible fixes
     - Setting up a new Rancher environment.
 
-- **Bug no. 6 - Cassandra container keeps restarting**
+- **Problem no. 6 - Cassandra container keeps restarting**
   - Where or when found
     - Bug found while watching the containers in Rancher.
     - This only happened when multiple containers activated.
