@@ -12,7 +12,7 @@ Thank you for the original creators!-->
 [1.3 Definitions, notations and abbreviations](#13-definitions-notations-and-abbreviations)  
 [1.4 References](#14-references)  
 [1.5 Document overview](#15-document-overview)  
-####[2. System Overview](#2-system-overview)
+####[2. System Overview](#20-system-overview)
 [2.1 Application area's description](#21-application-areas-description)  
 [2.2 System's relation with its environment](#22-systems-relation-with-its-environment)  
 [2.3 Setup-environment](#23-setup-environment)  
@@ -30,7 +30,7 @@ Thank you for the original creators!-->
 
 ***
 
-# 1.Introduction
+#1. Introduction
 <!--
 This chapter gives an overview of the design.
 -->
