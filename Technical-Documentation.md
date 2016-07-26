@@ -10,7 +10,7 @@ Thank you for the original creators!-->
 1.1 [The Purpose and coverage](#11-the-purpose-and-coverage)  
 1.2 [Product and the environment](#12-product-and-the-environment)  
 1.3 [Definitions, notations and abbreviations](#13-definitions-notations-and-abbreviations)    
-2. [**System Overview**](#20-system-overview)  
+2. [**System Overview**](#2-system-overview)  
 2.1 [Application area's description](#21-application-areas-description)  
 2.2 [System's relation with its environment](#22-systems-relation-with-its-environment)  
 2.3 [Setup-environment](#23-setup-environment)  
