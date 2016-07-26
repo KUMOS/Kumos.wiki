@@ -13,7 +13,7 @@ Kumos is all about the Cloud. We specialize in designing, developing and maintai
 |----|----|
 | Planning the Cloud | [Planning Documentation](Planning) |
 | Executing the Cloud | [Executive Documentation](Executing) |
-| Finding the Bugs | [Bug Documentation](Bug-report) |
+| Finding the Problems | [Known problems and bugs](known-problems-and-bugs) |
 <!--
 | Explaining the Techs | [**Technical Documentation**](Technical-Documentation) |
 -->
