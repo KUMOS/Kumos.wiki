@@ -22,7 +22,7 @@ Thank you for the original creators!-->
 3.3 [Error and exception handling](#33-error-and-exception-handling)   
 4. [**Prefabricated parts and special technical solutions**](#4-prefabricated-parts-and-special-technical-solutions)
 5. [**Abandoned implementation options**](#5-abandoned-implementation-options)
-6. [**Thoughts on follow-up development**](#6-thoughts-on-follow-up-development)
+6. [**Thoughts on follow up development**](#6-thoughts-on-follow-up-development)
 7. [**Additionally: open thoughts**](#7-additionally-open-thoughts)
 
 ***
@@ -329,7 +329,7 @@ We considered using pfSense as a gateway router, but ended up using Ubuntu-serve
 
 ***
 
-##6. Thoughts of follow-up development
+##6. Thoughts on follow up development
 <!--
 Useful thoughts collected during the project, which aren't designed more accurately or implemented considering the limitations (lack of time, money, resources or skills) of this project. Thoughts on follow-up development should be numbered so that referencing to them would be easier later. Date and proposer's name(initials) help in the post mortem, if the project surprisingly ends up receiving additional funding for follow-up development later. At the end of the project this chapter is collected in the end of the project plan. Thoughts on follow-up development could also be portrayed as an own supplement.
 -->
