@@ -21,5 +21,11 @@ This page contains documentation in picture form. Some fine pictures from the Pr
 
 ***
 
+***This can happen with Rancher master sometimes***
+![](https://github.com/KUMOS/Kumos/blob/master/assets/rancher-master-after-47-days.jpg)
+
+
+***
+
 ***The beautiful artwork of our artists***
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/taulu.png)
