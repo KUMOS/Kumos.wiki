@@ -7,14 +7,17 @@ You have entered the Cloud of Kumos. Below you shall find information about our 
 ## About Kumos
 Kumos is all about the Cloud. We specialize in designing, developing and maintaining the Cloud Services for our customers. We aim to provide you the best Cloud we possibly can.
 ***
-**Documentations can be found below**
 
+##Documentations can be found below
+1. [**Technical Documentation**](Technical-Documentation)  
+2. [**Setting up the Cloud**](Cloud-setup)
+
+<!--
 | What is it | Document to examine |
 |----|----|
 | Planning the Cloud | [Planning Documentation](Planning) |
 | Executing the Cloud | [Executive Documentation](Executing) |
 | Finding the Problems | [Known problems and bugs](known-problems-and-bugs) |
-<!--
 | Explaining the Techs | [**Technical Documentation**](Technical-Documentation) |
 -->
 ***
