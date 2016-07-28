@@ -181,3 +181,6 @@ baasbox-data:
 Basically, all you need for the compose is the name, image and ports the Service uses. Image is the one you have in your DockerHub, for example *iotitude/baasbox* in the example above.
 
 Now your Service should be starting fine and in no time you should have your first Service up and running.
+
+### Creating your own Catalog
+The Rancher Catalog can be a smart way of doing things, if you have a lot of Services to add.
