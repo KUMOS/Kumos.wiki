@@ -231,4 +231,4 @@ category: *Category of the Service.
 Once this is done, head on into Rancher and go to Admin and Settings. In there you can *Add Catalog URL*. Give a name for the Catalog and the link for the Github repository, for example *https://github.com/your_repo_name.git*. It must be in *.git* in order to work.
 The Rancher updates the Catalog template every now and then, if some modifications have been made in Github.
 
-For more information, please check the official Rancher Documentation on their [website](http://rancher.com/building-rancher-catalog-templates).
+For more information, please check the official Rancher Documentation on their [**website**](http://rancher.com/building-rancher-catalog-templates).
