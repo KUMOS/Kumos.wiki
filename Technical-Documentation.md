@@ -330,13 +330,13 @@ Useful thoughts collected during the project, which aren't designed more accurat
 
 With more resources it would be interesting to try a decentralized cluster with multiple locations of Ranchers slaves. 
 
-Getting rid of the single point of failure in Ranchers master would be important.
+Getting rid of the single point of failure in Ranchers master.
 
 General automating of service deployment. 
 
 Competent utilization of Cassandra. 
 
-Some level of Cyber security would most likely be necessary. 
+Some level of Cyber security would most likely be necessary, but it was skipped as this was a simple proof of concept.
 
 ***
 <!--
