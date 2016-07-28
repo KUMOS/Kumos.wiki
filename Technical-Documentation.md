@@ -239,8 +239,9 @@ As databases for our Cloud we use Github, DockerHub and Ubuntu-servers.
 
 From Github we get our scripts and docker composes, from Dockerhub our Docker builds and utility from Ubuntu-servers. 
 
-##3.3 Error and exception handling
 <!--
+##3.3 Error and exception handling
+
 Error and exception handling on a general (architectural) level. In chapter 4 it is depicted in detail on a modular level.
 Error message texts should be attached in the design phase (it would be better to think about them already in definition phase). In regards of exception handling, following matters should be taken into consideration:
 
