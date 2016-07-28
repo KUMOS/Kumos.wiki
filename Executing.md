@@ -1,9 +1,19 @@
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/goodpic_smaller_reso.png)
 
+# Documents of the Project
+
+The official documents of the Project can be found below.
+
+##1. The official Technical Documentation can be found **[here](https://github.com/KUMOS/Kumos/wiki/Technical-Documentation)**.
+
+##2. Documentation about Cloud Setup can be read [**here**](https://github.com/KUMOS/Kumos/wiki/Cloud-setup).
+
+***
+<!--
 ## Documentation about Execution
 This page contains the unofficial documentation about our part in the Project. It shall tell you how the Cloud was constructed and managed and also what was made on each Sprint.
 
-The official Technical Documentation can be **[here](https://github.com/KUMOS/Kumos/wiki/Technical-Documentation)**.
+
 ***
 ## Sprint 1
 On this second week of Project we finally had access to our Server Room. We started of by installing Ubuntu 14.04 to six computers and got them running fine. Next job was to install Docker and Rancher services to our machines. This was all done manually, so it took a good long time to do. 
@@ -43,3 +53,4 @@ Here is a picture of our Server Room arrangement.
 The fourth Sprint came with new possibilities. During this Sprint our job was to work on the Rancher stability and also provide access for IoTitude to our Cloud. This was done with NAT port forwarding on our Router.
 
 NAT port forwarding allowed us to create access to Services in the Rancher Cloud for the IoTitude. A Service in the Cloud, behind a certain IP address can be connected via another IP address of the Overflow network, which was present in the other Project room. This way people in the other room could access our Cloud from their own computers, just like it works in the real world. But this is how it basically works.
+-->
