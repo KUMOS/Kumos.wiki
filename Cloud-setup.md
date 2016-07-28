@@ -4,7 +4,7 @@
 
 This documentation shall contain information about how the Cloud was constructed. The scripts needed for the Cloud are described here.
 
-Please, see our official [**Technical Documentation**](https://github.com/KUMOS/Kumos/wiki/technical-documentation) for more information.
+Please, see the [**Technical Documentation**](https://github.com/KUMOS/Kumos/wiki/technical-documentation) for more information.
 
 ## Setting up the Cloud
 The Cloud was first setup on six computers, which were connected to a switch that was connected to our router and DHCP (Dynamic Host Configuration Protocol). This was soon updated to ten machines, which were setup as the ones before, and soon after this to 12 computers. This last setup was then maintained till the end of the Project.
