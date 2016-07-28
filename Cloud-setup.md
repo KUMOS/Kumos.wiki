@@ -11,14 +11,14 @@ The Cloud was first setup on six computers, which were connected to a switch tha
 
 Physically the machines were located on four tables next to each other. This was suitable for our purposes, because the access to all machines was easy, if such need arose. Small size of our Cloud was perfect, for the needed services weren't that many; they could easily be ran on our Cloud.
 
-Here is a top-down picture of our Server Room.
+Here is a top-down picture of our **Server Room**.
 ![](https://github.com/KUMOS/Kumos/blob/master/assets/server.png)
 
 The machines used Linux operating system. To be more precise, we used Ubuntu 14.04 Server-version on our the Cloud machines. Computers that were used by us had Ubuntu 14.04 installed, with graphical user interface.
 
 The OS installation was made with PXE boot from our DHCP with a special script, which installed the operating system and made them part of the Rancher environment. This was done automatically, if the computers boot order was set to netboot.
 
-The script to achieve this can be seen [**here**](https://github.com/KUMOS/Kumos/blob/master/files/ubuntu.preseed) in total of 500 rows. The added feature is in the last rows, and can be seen below.
+The script to **install the OS** can be seen [**here**](https://github.com/KUMOS/Kumos/blob/master/files/ubuntu.preseed) in total of 500 rows. The added feature is in the last rows, and can be seen below.
 ```
 d-i preseed/late_command string \
     cd /target; \
@@ -39,7 +39,7 @@ This is the basic idea at least. The reality can be different, however.
 ### Constructing the Rancher
 Rancher is a special platform to run Docker containers on. This platform is quite new, maybe a few years old, and is still in development. Rancher was chosen as a platform for the Cloud Infrastructure, for it was new and no one knew anything about it.
 
-The script to install Rancher master is shown below. It can be found [**here**](https://github.com/KUMOS/Kumos/blob/master/files/rancher-master.sh).
+The script to install **Rancher master** is shown below. It can be found [**here**](https://github.com/KUMOS/Kumos/blob/master/files/rancher-master.sh).
 ```
 sudo apt-get update
 sudo apt-get upgrade -y
@@ -73,7 +73,7 @@ Next we take a look how the Rancher slaves were made and activated as part of Ra
 
 We had 13 slaves total, one of them being a real server machine and the rest normal computers. The operating system was Ubuntu 14.04 Server-version and it was installed with PXE boot, together with Rancher agent to make them slaves.
 
-The script below shows how the new slaves were installed to the Cloud.
+The script below shows how the new **Rancher slaves** were installed to the Cloud.
 
 ```
 #!/bin/bash
