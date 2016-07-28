@@ -18,12 +18,9 @@ Thank you for the original creators!-->
 2.5 [Solution's essential preconditions](#25-solutions-essential-preconditions)  
 3. [**Description of the Architecture**](#3-description-of-the-architecture)  
 3.1 [Software architecture, modules and processes](#31-software-architecture-modules-processes-and-designing-principles)  
-3.2 [Database architecture](#32-database-architecture)  
-3.3 [Error and exception handling](#33-error-and-exception-handling)   
-4. [**Prefabricated parts and special technical solutions**](#4-prefabricated-parts-and-special-technical-solutions)
-5. [**Abandoned implementation options**](#5-abandoned-implementation-options)
-6. [**Thoughts on follow up development**](#6-thoughts-on-follow-up-development)
-7. [**Additionally: open thoughts**](#7-additionally-open-thoughts)
+3.2 [Database architecture](#32-database-architecture)    
+4. [**Abandoned implementation options**](#5-abandoned-implementation-options)
+5. [**Thoughts on follow up development**](#6-thoughts-on-follow-up-development)
 
 ***
 
