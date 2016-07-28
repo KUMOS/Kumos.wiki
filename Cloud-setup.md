@@ -39,7 +39,9 @@ This is the basic idea at least. The reality can be different, however.
 ### Constructing the Rancher
 Rancher is a special platform to run Docker containers on. This platform is quite new, maybe a few years old, and is still in development. Rancher was chosen as a platform for the Cloud Infrastructure, for it was new and no one knew anything about it.
 
-The script to install **Rancher master** is shown below. It can be found [**here**](https://github.com/KUMOS/Kumos/blob/master/files/rancher-master.sh).
+#### Rancher master
+
+The script to install Rancher master is shown below. It can be found [**here**](https://github.com/KUMOS/Kumos/blob/master/files/rancher-master.sh).
 ```
 sudo apt-get update
 sudo apt-get upgrade -y
@@ -69,11 +71,15 @@ Rancher is based on Java and sometimes the java process on our Rancher master co
 
 As you can see, Java has taken nearly 400% of Rancher masters 4 CPU cores and over a third of RAM, which is quite bad. When this happens, Rancher wont actually work at all. The Cloud is working during this episode, but you can not do anything in the Rancher admin. Therefore it is advised to reboot the master every now and then. This won't brake the Cloud, the slaves manage by themselves for awhile.
 
+***
+
+#### Rancher slave
+
 Next we take a look how the Rancher slaves were made and activated as part of Rancher Cloud.
 
 We had 13 slaves total, one of them being a real server machine and the rest normal computers. The operating system was Ubuntu 14.04 Server-version and it was installed with PXE boot, together with Rancher agent to make them slaves.
 
-The script below shows how the new **Rancher slaves** were installed to the Cloud.
+The script below shows how the new Rancher slaves were installed to the Cloud.
 
 ```
 #!/bin/bash
@@ -114,3 +120,62 @@ PATH=/usr/local/sbin:usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 */15 * * * * root /mos/ping.sh
 EOF
 ```
+
+## Inside the Rancher
+Once the Rancher master and some slaves have been installed you can move on to the Rancher itself. Rancher can be accessed via your browser at *rancher.master.ip.address:8080*. Once inside you should see the Rancher panel opening. From here you can do anything and everything related to Rancher.
+
+### Preconditions
+In order to add a Service to Rancher, you need to have DockerHub and Github account. Github account is linked to the one in DockerHub. The needed *Dockerfile* for the Containers are stored in Github, but they are built in DockerHub. You can read instructions how to do this from [DockerHub](hub.docker.com).
+
+Here is an example of a *Dockerfile*; this one was used to build our Kaa containers.
+```
+FROM nimmis/java:oracle-8-jdk
+
+#Install build dependencies
+RUN apt-get update && apt-get install -y maven gcc cmake wget
+
+#ADD https://github.com/kaaproject/kaa/releases/download/v0.9.0/kaa-#deb-0.9.0.tar.gz /deb
+RUN mkdir -p /kaa \
+    && wget --no-check-certificate https://github.com/kaaproject/kaa/releases/download/v0.9.0/kaa-deb-0.9.0.tar.gz -P /kaa 
+RUN tar -xvzf /kaa/kaa-deb-0.9.0.tar.gz -C /kaa
+RUN dpkg -i /kaa/deb/kaa-node.deb
+
+RUN service kaa-node stop
+
+#Don't prompt for password
+RUN sudo echo 'kaa     ALL=(ALL) NOPASSWD: ALL' >> /etc/sudoers
+RUN sed -i '3s/.*/nosql_db_provider_name=cassandra/' /etc/kaa-node/conf/nosql-dao.properties
+# Set mariadb host
+RUN sed -i "s/\(jdbc_url *= *\).*/\1jdbc\:mysql\:failover\:\/\/mariadb\:3306\/kaa/" /usr/lib/kaa-node/conf/admin-dao.properties
+RUN sed -i "s/\(jdbc_password *= *\).*/\1adminkadmin/" /usr/lib/kaa-node/conf/admin-dao.properties
+RUN sed -i "s/\(jdbc_host_port *= *\).*/\1mariadb\:3306/" /usr/lib/kaa-node/conf/sql-dao.properties
+RUN sed -i "s/\(jdbc_password *= *\).*/\1adminkadmin/" /usr/lib/kaa-node/conf/sql-dao.properties
+# Set zookeeper host
+RUN sed -i "s/\(zk_host_port_list *= *\).*/\1zookeeper\:2181/" /usr/lib/kaa-node/conf/kaa-node.properties
+RUN sed -i "s/\(transport_public_interface *= *\).*/\1localhost=kaa/" /usr/lib/kaa-node/conf/kaa-node.properties
+
+EXPOSE 8080 25 20 9888 9889 9997 9999
+RUN service kaa-node start
+RUN /bin/bash
+```
+For more information about used *Dockerfile*s, please check out our [DockerHub profile](hub.docker.com/u/supermies). You can also check out [IoTitude's DockerHub](hub.docker.com/u/iotitude).
+
+### Adding services
+Adding Services to Rancher is easy once you have the preconditions all working. 
+
+To add Service you need to create a Stack and give a name for the Service. You also need to make a docker compose for the Service. Here is an example of *docker-compose.yml* for Baasbox:
+```
+baasbox:
+  ports:
+  - 9000:9000/tcp
+  labels:
+    io.rancher.sidekicks: baasbox-data
+  image: iotitude/baasbox
+  volumes_from:
+  - baasbox-data
+baasbox-data:
+  labels:
+    io.rancher.container.start_once: 'true'
+  image: iotitude/baasbox-data
+```
+Basically, all you need for the compose is the name, image and ports the Service uses. Image is the one you have in your DockerHub.
