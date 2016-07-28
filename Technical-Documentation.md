@@ -313,7 +313,7 @@ flexibility
 portability or mobility. Especially if some special or deviating method to do something. Tools that are being used for the implementation can also be mentioned here, in the event that is really relevant to mention already in this (design) stage (rare and not recommended, e.g B-translator's version 2.77 which supports D-library 4.56). Project plan should have accurate information in regards of the tools. For example whether the program can recover automatically after a power outage or from operating system "crashing"?
 -->
 
-##5. Abandoned implementation options
+##4. Abandoned implementation options
 <!--
 Thought but abandoned execution options are recommended to document with justifications to some chapter or section with dates. Then the next reader of the document can see the alternative solutions that have been thought of. Also if you are going to read the design document later it can be hard to recall what things had been thought of when creating the system.
 
@@ -326,7 +326,7 @@ We considered using pfSense as a gateway router, but ended up using Ubuntu-serve
 
 ***
 
-##6. Thoughts on follow up development
+##5. Thoughts on follow up development
 <!--
 Useful thoughts collected during the project, which aren't designed more accurately or implemented considering the limitations (lack of time, money, resources or skills) of this project. Thoughts on follow-up development should be numbered so that referencing to them would be easier later. Date and proposer's name(initials) help in the post mortem, if the project surprisingly ends up receiving additional funding for follow-up development later. At the end of the project this chapter is collected in the end of the project plan. Thoughts on follow-up development could also be portrayed as an own supplement.
 -->
@@ -342,8 +342,8 @@ Competent utilization of Cassandra.
 Some level of Cyber security would most likely be necessary. 
 
 ***
-
-##7. Additionally: open thoughts
 <!--
+##7. Additionally: open thoughts
+
 This chapter is unofficial and it shouldn't exist at the end of the project. Open, or things that require resolution, are marked here during the project's lifetime, so that they could be remembered to resolve before document's completion. -->
 
