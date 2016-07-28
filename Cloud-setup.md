@@ -183,4 +183,52 @@ Basically, all you need for the compose is the name, image and ports the Service
 Now your Service should be starting fine and in no time you should have your first Service up and running.
 
 ### Creating your own Catalog
-The Rancher Catalog can be a smart way of doing things, if you have a lot of Services to add.
+The Rancher Catalog can be a smart way of doing things, if you have a lot of Services to add. This can be done quite easily.
+
+To achieve this, a special folder construction must be done. To make it easier to understand we shall show you how it is done.
+
+The folders MUST be done as the following:
+
+***Master branch***
+- templates
+  - *some name for the folder*
+    - 0 (folder)
+      - docker-compose.yml
+      - rancher-compose.yml
+    - catalogIcon-*something*.png
+    - config.yml
+
+Next we explain what these folders and files are.
+
+The *0* folder is the place for docker- and rancher-composes. We have already seen how the *docker-compose.yml* is made, but the rancher.compose.yml might be something new. It can, for example, be something like this:
+```
+.catalog:
+  name: *desired service name*
+  version: 0.1
+  description: |
+    This is just some description for the Service.
+  uuid: *service_name*-0
+  questions:
+    - variable: "exo-scale"
+      description: "Number of exosphere nodes"
+      label: "Number of Exosphere Nodes:"
+      required: true
+      default: 1
+      type: "int"
+```
+It is important to have the *.catalog:* correctly, otherwise it won't work properly.
+
+The *catalogIcon-something.png* is just a picture you want the Service to have in the Catalog.
+
+The final thing is the *config.yml*. It goes something like this:
+```
+name: *Service name*
+description: | 
+  Description of the Service for the Catalog.
+version: 0.1
+category: *Category of the Service.
+```
+Once this is done, head on into Rancher and go to Admin and Settings. In there you can *Add Catalog URL*. Give a name for the Catalog and the link for the Github repository, for example *https://github.com/your_repo_name.git*. It must be in *.git* in order to work.
+The Rancher updates the Catalog template every now and then, if some modifications have been made in Github.
+
+For more information, please check the official Rancher Documentation on their [website](http://rancher.com/building-rancher-catalog-templates).
