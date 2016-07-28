@@ -293,12 +293,10 @@ Whether the module is complex, you can use pseudo code, activity charts etc. A s
 ###4.1.5 Error handling
 
 Description of the handling of errors and exceptions on a modular level.
--->
 
-***
 
 ##4. Prefabricated parts and special technical solutions
-<!--
+
 In the event that there are prefabricated parts or so called external component, the following is reported:
 
 From where they have been received
@@ -313,8 +311,6 @@ maintenance
 flexibility
 portability or mobility. Especially if some special or deviating method to do something. Tools that are being used for the implementation can also be mentioned here, in the event that is really relevant to mention already in this (design) stage (rare and not recommended, e.g B-translator's version 2.77 which supports D-library 4.56). Project plan should have accurate information in regards of the tools. For example whether the program can recover automatically after a power outage or from operating system "crashing"?
 -->
-
-***
 
 ##5. Abandoned implementation options
 <!--
