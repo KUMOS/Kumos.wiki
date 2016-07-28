@@ -178,4 +178,6 @@ baasbox-data:
     io.rancher.container.start_once: 'true'
   image: iotitude/baasbox-data
 ```
-Basically, all you need for the compose is the name, image and ports the Service uses. Image is the one you have in your DockerHub.
+Basically, all you need for the compose is the name, image and ports the Service uses. Image is the one you have in your DockerHub, for example *iotitude/baasbox* in the example above.
+
+Now your Service should be starting fine and in no time you should have your first Service up and running.
