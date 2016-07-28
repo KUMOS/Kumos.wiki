@@ -1,3 +1,5 @@
+![Company logo](https://github.com/KumosOy/Kumos/blob/master/assets/kumos_logo_horizontal.png)
+
 # Cloud setup
 
 This documentation shall contain information about how the Cloud was constructed and how it can be done again. The scripts needed for the Cloud are described here.
